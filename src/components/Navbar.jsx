@@ -8,6 +8,18 @@ const Navbar = () => {
     const [scrolled, setScrolled] = useState(false);
     const [isOpen, setIsOpen] = useState(false);
     const scrolledRef = useRef(false);
+    const toggleRef = useRef(null);
+
+    useEffect(() => {
+        if (!isOpen) return;
+        const onKeyDown = (e) => {
+            if (e.key !== 'Escape') return;
+            setIsOpen(false);
+            toggleRef.current?.focus();
+        };
+        window.addEventListener('keydown', onKeyDown);
+        return () => window.removeEventListener('keydown', onKeyDown);
+    }, [isOpen]);
 
     useEffect(() => {
         const handleScroll = () => {
@@ -52,6 +64,7 @@ const Navbar = () => {
                 </Link>
 
                 <button
+                    ref={toggleRef}
                     type="button"
                     className={`${styles.hamburger} ${isOpen ? styles.open : ''}`}
                     onClick={toggleMenu}

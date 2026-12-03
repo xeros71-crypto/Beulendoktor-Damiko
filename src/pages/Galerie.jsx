@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useCallback } from 'react';
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
 import BackButton from '../components/BackButton';
@@ -7,21 +7,14 @@ import { GALERIE_SEO, buildGallerySchema } from '../data/businessSchema';
 import { getResponsiveWebpSrcSet } from '../utils/responsiveImage';
 import pageStyles from '../styles/PageLayout.module.css';
 import galleryStyles from '../components/Gallery.module.css';
+import Lightbox from '../components/Lightbox';
 
 const gallerySchema = buildGallerySchema();
 
 const Galerie = () => {
     const allImages = useGalleryItems();
     const [selectedImage, setSelectedImage] = useState(null);
-
-    useEffect(() => {
-        if (!selectedImage) return;
-        const onKeyDown = (e) => {
-            if (e.key === 'Escape') setSelectedImage(null);
-        };
-        window.addEventListener('keydown', onKeyDown);
-        return () => window.removeEventListener('keydown', onKeyDown);
-    }, [selectedImage]);
+    const closeLightbox = useCallback(() => setSelectedImage(null), []);
 
     return (
         <>
@@ -83,28 +76,7 @@ const Galerie = () => {
                     ))}
                 </div>
 
-                {selectedImage && (
-                    <div
-                        className={galleryStyles.lightbox}
-                        role="dialog"
-                        aria-modal="true"
-                        aria-label={selectedImage.title}
-                        onClick={() => setSelectedImage(null)}
-                    >
-                        <button
-                            type="button"
-                            className={galleryStyles.closeButton}
-                            onClick={() => setSelectedImage(null)}
-                            aria-label="Ansicht schließen"
-                        >
-                            &times;
-                        </button>
-                        <div className={galleryStyles.lightboxContent} onClick={(e) => e.stopPropagation()}>
-                            <img src={selectedImage.src} alt={selectedImage.alt} decoding="async" />
-                            <p className={galleryStyles.lightboxCaption}>{selectedImage.title}</p>
-                        </div>
-                    </div>
-                )}
+                {selectedImage && <Lightbox image={selectedImage} onClose={closeLightbox} />}
 
                 <BackButton to="/" label="Zurück zur Startseite" />
             </div>

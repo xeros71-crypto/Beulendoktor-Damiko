@@ -113,7 +113,7 @@ const Hero = () => {
                         <div key={usp.title} className={styles.uspCard}>
                             <div className={styles.uspIcon}>{usp.icon}</div>
                             <div>
-                                <h2 className={styles.uspTitle}>{usp.title}</h2>
+                                <p className={styles.uspTitle}>{usp.title}</p>
                                 <p className={styles.uspDesc}>{usp.desc}</p>
                             </div>
                         </div>

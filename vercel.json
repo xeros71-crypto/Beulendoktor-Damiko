@@ -66,12 +66,7 @@
     { "source": "/datenschutzerklaerung", "destination": "/datenschutz", "permanent": true },
     { "source": "/leistungen", "destination": "/lackierungen", "permanent": true },
     { "source": "/leasing", "destination": "/leasingruecklaeufer", "permanent": true },
-    { "source": "/kontakt", "destination": "/#contact", "permanent": true }
-  ],
-  "rewrites": [
-    {
-      "source": "/((?!\\.well-known|api|.*\\.(?:json|xml|txt|yaml|yml|html)$).*)",
-      "destination": "/"
-    }
+    { "source": "/kontakt", "destination": "/#contact", "permanent": true },
+    { "source": "/ueber-uns", "destination": "/#about", "permanent": true }
   ]
 }

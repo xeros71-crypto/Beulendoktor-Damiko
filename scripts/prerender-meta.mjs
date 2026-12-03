@@ -114,6 +114,13 @@ function buildAllRoutes() {
         });
     }
 
+    routes.push({
+        slug: '404',
+        noindex: true,
+        title: 'Seite nicht gefunden | Beulendoktor Damiko',
+        description: 'Die angeforderte Seite existiert leider nicht oder wurde verschoben.',
+    });
+
     return routes;
 }
 
@@ -248,7 +255,9 @@ function injectRouteHtml(templateHtml, route, appHtml, cssBundles) {
     }
 
     html = html.replace('</head>', `  ${metaTags}\n</head>`);
-    html = html.replace('<div id="root"></div>', `<div id="root">${cleanedAppHtml}</div>`);
+    // data-route sagt dem Client, ob das HTML zur Adresse passt und hydriert werden kann
+    const dataRoute = route.slug === '404' ? '404' : `/${route.slug}`;
+    html = html.replace('<div id="root"></div>', `<div id="root" data-route="${dataRoute}">${cleanedAppHtml}</div>`);
     return html;
 }
 
@@ -286,7 +295,7 @@ async function main() {
 
     for (const route of routes) {
         const routeUrl = route.slug ? `/${route.slug}` : '/';
-        const { html: appHtml } = render(routeUrl);
+        const { html: appHtml } = await render(routeUrl);
         const fullHtml = injectRouteHtml(templateHtml, route, appHtml, cssBundles);
 
         if (!route.slug) {

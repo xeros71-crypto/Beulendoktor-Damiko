@@ -33,9 +33,10 @@ const MainLayout = () => {
 
     return (
         <div className="app">
+            <a href="#main" className="skip-link">Zum Inhalt springen</a>
             <ScrollProgress routeKey={pathname} />
             <Navbar />
-            <main>
+            <main id="main" tabIndex={-1}>
                 <Outlet />
             </main>
             <Footer />

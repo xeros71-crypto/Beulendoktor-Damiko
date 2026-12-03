@@ -134,7 +134,7 @@ const Footer = () => {
             </nav>
 
             <div className={styles.bottom}>
-                <p>&copy; {new Date().getFullYear()} {BUSINESS_INFO.name} · {BUSINESS_INFO.legalName}. Alle Rechte vorbehalten.</p>
+                <p suppressHydrationWarning>&copy; {new Date().getFullYear()} {BUSINESS_INFO.name} · {BUSINESS_INFO.legalName}. Alle Rechte vorbehalten.</p>
             </div>
         </footer>
     );

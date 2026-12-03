@@ -1,3 +1,4 @@
+import { useEffect, useSyncExternalStore } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { useLocation } from 'react-router-dom';
 import PropTypes from 'prop-types';
@@ -10,6 +11,8 @@ import {
     serializeJsonLd,
 } from '../data/businessSchema';
 
+const subscribe = () => () => {};
+
 const SEO = ({
     title,
     description,
@@ -20,7 +23,16 @@ const SEO = ({
     schema,
 }) => {
     const { pathname } = useLocation();
-    if (typeof document === 'undefined') {
+    // false auf dem Server und während der Hydration, danach true
+    const isClient = useSyncExternalStore(subscribe, () => true, () => false);
+
+    // Die vorgerenderten Tags entfernen, sobald React die eigenen gesetzt hat
+    useEffect(() => {
+        if (!isClient) return;
+        document.querySelectorAll('[data-rh="true"]').forEach((node) => node.remove());
+    }, [isClient]);
+
+    if (!isClient) {
         return null;
     }
 

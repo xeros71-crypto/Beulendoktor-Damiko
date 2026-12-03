@@ -302,6 +302,12 @@
     margin-bottom: 0.25rem;
 }
 
+@media (max-width: 768px) {
+    .uspTitle {
+        line-height: 1.35;
+    }
+}
+
 .uspDesc {
     font-size: 0.87rem;
     color: var(--text-secondary);

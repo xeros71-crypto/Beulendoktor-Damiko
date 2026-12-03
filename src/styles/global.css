@@ -168,3 +168,30 @@ button {
         font-size: 0.95rem;
     }
 }
+
+/* Sprunglink: nur bei Tastaturfokus sichtbar */
+.skip-link {
+    position: fixed;
+    top: 0.75rem;
+    left: 0.75rem;
+    z-index: 20000;
+    padding: 0.65rem 1rem;
+    border-radius: 8px;
+    background: var(--accent-primary);
+    color: #161129;
+    font-weight: 700;
+    transform: translateY(-200%);
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+}
+
+main:focus {
+    outline: none;
+}
+
+/* Seitlich einfahrende Reveal-Elemente dürfen die Handyansicht nicht verbreitern */
+main {
+    overflow-x: clip;
+}

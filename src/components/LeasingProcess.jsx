@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { BUSINESS_INFO } from '../data/businessSchema';
+import { getResponsiveWebpSrcSet } from '../utils/responsiveImage';
 import styles from './LeasingProcess.module.css';
 
 const steps = [
@@ -51,14 +52,21 @@ const LeasingProcess = () => {
 
                     <div className={`${styles.visualCol} reveal-right`}>
                         <div className={styles.imageCard}>
-                            <img
-                                src="/images/leasing.jpg"
-                                alt="Leasingrückläufer Beratung und Vorbereitung bei Beulendoktor Damiko"
-                                width={640}
-                                height={426}
-                                loading="lazy"
-                                decoding="async"
-                            />
+                            <picture>
+                                <source
+                                    type="image/webp"
+                                    srcSet={getResponsiveWebpSrcSet('/images/leasing.jpg')}
+                                    sizes="(max-width: 900px) 92vw, 480px"
+                                />
+                                <img
+                                    src="/images/leasing.jpg"
+                                    alt="Leasingrückläufer Beratung und Vorbereitung bei Beulendoktor Damiko"
+                                    width={640}
+                                    height={426}
+                                    loading="lazy"
+                                    decoding="async"
+                                />
+                            </picture>
                         </div>
                         <div className={styles.ctaBox}>
                             <p>

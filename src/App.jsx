@@ -1,4 +1,4 @@
-import { lazy, Suspense } from 'react';
+import { Suspense } from 'react';
 import { Routes, Route, Navigate } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
 import MainLayout from './components/MainLayout';
@@ -7,14 +7,15 @@ import CookieConsent from './components/CookieConsent';
 import ErrorBoundary from './components/ErrorBoundary';
 import { services } from './data/services';
 import { REGIONAL_SLUGS } from './data/regionalNav';
-
-const ServiceRoute = lazy(() => import('./pages/ServiceRoute'));
-const RegionalRoute = lazy(() => import('./pages/RegionalRoute'));
-const Galerie = lazy(() => import('./pages/Galerie'));
-const AdminGallery = lazy(() => import('./pages/AdminGallery'));
-const Impressum = lazy(() => import('./components/Impressum'));
-const Datenschutz = lazy(() => import('./components/Datenschutz'));
-const NotFound = lazy(() => import('./pages/NotFound'));
+import {
+  ServiceRoute,
+  RegionalRoute,
+  Galerie,
+  AdminGallery,
+  Impressum,
+  Datenschutz,
+  NotFound,
+} from './routes';
 
 function App() {
   return (

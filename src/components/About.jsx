@@ -1,4 +1,5 @@
 import { BUSINESS_INFO } from '../data/businessSchema';
+import { getResponsiveWebpSrcSet } from '../utils/responsiveImage';
 import styles from './About.module.css';
 
 const About = () => {
@@ -7,15 +8,22 @@ const About = () => {
             <div className={styles.container}>
                 <div className={`${styles.imageWrapper} reveal-left`}>
                     <div className={styles.imageFrame}>
-                        <img
-                            src="/images/smart-repair-1.jpg"
-                            alt="Präzise Autolackierung und Smart Repair bei Beulendoktor Damiko"
-                            className={styles.image}
-                            width={640}
-                            height={426}
-                            loading="lazy"
-                            decoding="async"
-                        />
+                        <picture>
+                            <source
+                                type="image/webp"
+                                srcSet={getResponsiveWebpSrcSet('/images/smart-repair-1.jpg')}
+                                sizes="(max-width: 900px) 92vw, 560px"
+                            />
+                            <img
+                                src="/images/smart-repair-1.jpg"
+                                alt="Präzise Autolackierung und Smart Repair bei Beulendoktor Damiko"
+                                className={styles.image}
+                                width={640}
+                                height={426}
+                                loading="lazy"
+                                decoding="async"
+                            />
+                        </picture>
                         <div className={styles.imageSheen} aria-hidden="true" />
                     </div>
                     <div className={styles.imageDecor} aria-hidden="true"></div>

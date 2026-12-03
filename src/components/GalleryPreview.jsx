@@ -1,21 +1,14 @@
-import { useState, useEffect } from 'react';
+import { useState, useCallback } from 'react';
 import { Link } from 'react-router-dom';
 import useGalleryItems from '../hooks/useGalleryItems';
 import { getResponsiveWebpSrcSet } from '../utils/responsiveImage';
 import styles from './Gallery.module.css';
+import Lightbox from './Lightbox';
 
 const GalleryPreview = () => {
     const galleryItems = useGalleryItems('referenzen');
     const [selectedImage, setSelectedImage] = useState(null);
-
-    useEffect(() => {
-        if (!selectedImage) return;
-        const onKeyDown = (e) => {
-            if (e.key === 'Escape') setSelectedImage(null);
-        };
-        window.addEventListener('keydown', onKeyDown);
-        return () => window.removeEventListener('keydown', onKeyDown);
-    }, [selectedImage]);
+    const closeLightbox = useCallback(() => setSelectedImage(null), []);
 
     return (
         <section id="arbeiten" className={styles.gallery}>
@@ -63,28 +56,7 @@ const GalleryPreview = () => {
                 </div>
             </div>
 
-            {selectedImage && (
-                <div
-                    className={styles.lightbox}
-                    role="dialog"
-                    aria-modal="true"
-                    aria-label={selectedImage.title}
-                    onClick={() => setSelectedImage(null)}
-                >
-                    <button
-                        type="button"
-                        className={styles.closeButton}
-                        onClick={() => setSelectedImage(null)}
-                        aria-label="Ansicht schließen"
-                    >
-                        &times;
-                    </button>
-                    <div className={styles.lightboxContent} onClick={(e) => e.stopPropagation()}>
-                        <img src={selectedImage.src} alt={selectedImage.alt} decoding="async" />
-                        <p className={styles.lightboxCaption}>{selectedImage.title}</p>
-                    </div>
-                </div>
-            )}
+            {selectedImage && <Lightbox image={selectedImage} onClose={closeLightbox} />}
         </section>
     );
 };
