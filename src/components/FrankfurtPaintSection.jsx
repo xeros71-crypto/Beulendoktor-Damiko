@@ -47,15 +47,15 @@ const frankfurtDistricts = [
 
 const FrankfurtPaintSection = () => {
     return (
-        <section id="autolackierer-frankfurt" className={styles.section} aria-labelledby="frankfurt-paint-heading">
+        <section id="lackexperte-frankfurt" className={styles.section} aria-labelledby="frankfurt-paint-heading">
             <div className={styles.inner}>
                 <div className={`${styles.header} reveal`}>
-                    <span className={styles.kicker}>Autolackierer Frankfurt am Main · 60433</span>
+                    <span className={styles.kicker}>Lackexperte Frankfurt am Main · 60433</span>
                     <h2 id="frankfurt-paint-heading" className={styles.heading}>
-                        Ihr Autolackierer in Frankfurt – Präzise Lackierung ohne unnötige Kosten
+                        Ihr Lackexperte in Frankfurt – Präzise Lackierung ohne unnötige Kosten
                     </h2>
                     <p className={styles.subtitle}>
-                        Als spezialisierter <strong>Autolackierer in Frankfurt am Main</strong> (Hagebuttenweg 2, 60433)
+                        Als spezialisierter <strong>Lackexperte in Frankfurt am Main</strong> (Hagebuttenweg 2, 60433)
                         verbinden wir moderne Kabinenlackierung mit Smart Repair und lackschadenfreier Dellentechnik.
                         Sie zahlen nur das, was technisch wirklich nötig ist – mit perfekter Farbanpassung ab dem ersten Blick.
                     </p>
@@ -101,8 +101,8 @@ const FrankfurtPaintSection = () => {
                             <span>Autolackierung &amp; Preise im Detail</span>
                             <span aria-hidden="true">&rarr;</span>
                         </Link>
-                        <Link to="/autolackiererei-frankfurt" className={styles.secondaryCta}>
-                            <span>Autolackiererei Frankfurt ansehen</span>
+                        <Link to="/lackexperte-frankfurt" className={styles.secondaryCta}>
+                            <span>Lackexperte Frankfurt ansehen</span>
                         </Link>
                     </div>
                 </div>

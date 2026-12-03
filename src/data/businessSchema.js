@@ -2,14 +2,14 @@ export const SITE_URL = 'https://damiko.de';
 export const BUSINESS_ID = 'https://damiko.de/#organization';
 export const WEBSITE_ID = 'https://damiko.de/#website';
 export const DEFAULT_OG_IMAGE = '/images/lackierung-kabine.jpg';
-export const DEFAULT_OG_IMAGE_ALT = 'Autolackierer Frankfurt – Fahrzeug in der Lackierkabine bei Beulendoktor Damiko';
+export const DEFAULT_OG_IMAGE_ALT = 'Lackexperte Frankfurt – Fahrzeug in der Lackierkabine bei Beulendoktor Damiko';
 
 export const BUSINESS_INFO = {
     name: 'Beulendoktor Damiko',
     legalName: 'Damiko Dellentechnik',
     ownerName: 'Jovan Kontic',
     email: 'damiko@web.de',
-    tagline: 'Autolackierer · Autolackierung · Smart Repair · Dellentechnik · Leasingrückläufer',
+    tagline: 'Lackexperte · Autolackierung · Smart Repair · Dellentechnik · Leasingrückläufer',
     foundedYear: 2014,
     street: 'Hagebuttenweg 2',
     postalCode: '60433',
@@ -29,17 +29,17 @@ export const BUSINESS_INFO = {
 };
 
 export const HOME_SEO = {
-    title: 'Autolackierer Frankfurt | Lackierung & Beulendoktor Damiko',
+    title: 'Lackexperte Frankfurt | Lackierung & Beulendoktor Damiko',
     description:
-        'Ihr Autolackierer in Frankfurt am Main (60433) seit 2014: Autolackierung, Teillackierung, Smart Repair & Beulendoktor. Exakte Farbanpassung & Hol-/Bringservice!',
+        'Ihr Lackexperte in Frankfurt am Main (60433) seit 2014: Autolackierung, Teillackierung, Smart Repair & Beulendoktor. Exakte Farbanpassung & Hol-/Bringservice!',
     keywords:
-        'Autolackierer Frankfurt, Autolackiererei Frankfurt, Autolackierung Frankfurt, Auto lackieren Frankfurt, Teillackierung Frankfurt, Smart Repair Frankfurt, Beulendoktor Frankfurt, Mobiler Ausbeulservice, Hagelschaden Frankfurt, Leasingrückläufer Frankfurt, Damiko',
+        'Lackexperte Frankfurt, Autolackierung Frankfurt, Auto lackieren Frankfurt, Teillackierung Frankfurt, Smart Repair Frankfurt, Beulendoktor Frankfurt, Mobiler Ausbeulservice, Hagelschaden Frankfurt, Leasingrückläufer Frankfurt, Damiko',
     image: DEFAULT_OG_IMAGE,
     imageAlt: DEFAULT_OG_IMAGE_ALT,
 };
 
 export const GALERIE_SEO = {
-    title: 'Referenzen & Galerie – Autolackierer Frankfurt | Beulendoktor Damiko',
+    title: 'Referenzen & Galerie – Lackexperte Frankfurt | Beulendoktor Damiko',
     description:
         'Vorher-Nachher-Referenzen von Beulendoktor Damiko in Frankfurt: Autolackierung, Teillackierung, Smart Repair & lackschadenfreie Dellenentfernung.',
     image: '/gallery/arbeit-2-porsche-911.jpg',
@@ -66,12 +66,12 @@ export const DATENSCHUTZ_SEO = {
 
 export const HOME_FAQS = [
     {
-        q: 'Was kostet ein Autolackierer in Frankfurt für eine Teillackierung?',
+        q: 'Was kostet ein Lackexperte in Frankfurt für eine Teillackierung?',
         a: 'Eine fachgerechte Teillackierung einzelner Karosserieteile (z. B. Stoßstange, Kotflügel oder Tür) liegt je nach Schadenstiefe, Vorarbeit und Lacktyp häufig bei ca. 400 € bis 600 €. Kleinere Kratzer lassen sich oft bereits per wirtschaftlichem Spot Repair ab ca. 150 € bis 250 € beseitigen.',
     },
     {
         q: 'Lackiert Beulendoktor Damiko auch Metallic-, Perlmutt- und Sonderlacke?',
-        a: 'Ja! Als erfahrener Autolackierer in Frankfurt arbeiten wir mit präziser Farbtonbestimmung und modernen Lackiersystemen für Uni-, Metallic-, Perlmutt- und Sonderlacke. Durch sauberes Beilackieren erzielen wir einen nahtlosen Übergang zum Werkslack.',
+        a: 'Ja! Als erfahrener Lackexperte in Frankfurt arbeiten wir mit präziser Farbtonbestimmung und modernen Lackiersystemen für Uni-, Metallic-, Perlmutt- und Sonderlacke. Durch sauberes Beilackieren erzielen wir einen nahtlosen Übergang zum Werkslack.',
     },
     {
         q: 'Welche Leistungen bietet Beulendoktor Damiko in Frankfurt an?',
@@ -117,18 +117,12 @@ export const BUSINESS_SAME_AS = [
 
 export const ALL_AREAS_SERVED = [
     { '@type': 'City', name: 'Frankfurt am Main' },
-    { '@type': 'AdministrativeArea', name: 'Wetteraukreis' },
     { '@type': 'AdministrativeArea', name: 'Rhein-Main-Gebiet' },
     { '@type': 'City', name: 'Bad Homburg vor der Höhe' },
     { '@type': 'City', name: 'Bad Vilbel' },
     { '@type': 'City', name: 'Offenbach am Main' },
     { '@type': 'City', name: 'Oberursel (Taunus)' },
     { '@type': 'City', name: 'Eschborn' },
-    { '@type': 'City', name: 'Karben' },
-    { '@type': 'City', name: 'Friedrichsdorf' },
-    { '@type': 'City', name: 'Rosbach vor der Höhe' },
-    { '@type': 'City', name: 'Friedberg (Hessen)' },
-    { '@type': 'City', name: 'Bad Nauheim' },
     { '@type': 'City', name: 'Kronberg im Taunus' },
     { '@type': 'City', name: 'Königstein im Taunus' },
     { '@type': 'City', name: 'Schwalbach am Taunus' },
@@ -236,12 +230,12 @@ export function buildOrganizationNode({ url, image, description, areaServed, inc
     return {
         '@type': ['AutoBodyShop', 'AutoRepair'],
         '@id': BUSINESS_ID,
-        name: `${BUSINESS_INFO.name} – Autolackierer & Dellentechnik Frankfurt`,
+        name: `${BUSINESS_INFO.name} – Lackexperte & Dellentechnik Frankfurt`,
         alternateName: [
             'Beulendoktor Damiko',
             'Damiko Dellentechnik',
-            'Autolackierer Damiko Frankfurt',
-            'Autolackiererei Damiko Frankfurt',
+            'Lackexperte Damiko Frankfurt',
+            'Lackexperte Damiko Frankfurt',
         ],
         url: url || `${SITE_URL}/`,
         image: image || `${SITE_URL}${DEFAULT_OG_IMAGE}`,
@@ -274,8 +268,8 @@ export function buildOrganizationNode({ url, image, description, areaServed, inc
         },
         knowsAbout: [
             'Autolackierung',
-            'Autolackierer Frankfurt',
-            'Autolackiererei Frankfurt',
+            'Lackexperte Frankfurt',
+            'Lackexperte Frankfurt',
             'Teillackierung',
             'Unfalllackierung',
             'Spot Repair',
@@ -340,7 +334,7 @@ export function buildHomeSchema(faqs = HOME_FAQS) {
             '@type': 'WebSite',
             '@id': WEBSITE_ID,
             url: `${SITE_URL}/`,
-            name: `${BUSINESS_INFO.name} – Autolackierer Frankfurt`,
+            name: `${BUSINESS_INFO.name} – Lackexperte Frankfurt`,
             inLanguage: 'de-DE',
             publisher: { '@id': BUSINESS_ID },
         },

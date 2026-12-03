@@ -32,13 +32,12 @@ const About = () => {
                 <div className={`${styles.content} reveal-right`}>
                     <span className={styles.kicker}>Über uns · Seit {BUSINESS_INFO.foundedYear}</span>
                     <h2 className={styles.subHeading}>
-                        Ihr Autolackierer &amp; mobiler Kfz-Ausbeulservice in Frankfurt am Main
+                        Ihr Lackexperte &amp; mobiler Kfz-Ausbeulservice in Frankfurt am Main
                     </h2>
                     <p className={styles.text}>
                         Seit <strong>{BUSINESS_INFO.foundedYear}</strong> steht <strong>{BUSINESS_INFO.name}</strong> in{' '}
                         <strong>Frankfurt am Main (60433)</strong> für präzises Handwerk rund um Autolackierungen,
-                        Teillackierungen, Smart Repair und lackschadenfreie Dellentechnik – im gesamten Raum Frankfurt,
-                        der Wetterau und im Rhein-Main-Gebiet.
+                        Teillackierungen, Smart Repair und lackschadenfreie Dellentechnik – im gesamten Raum Frankfurt und im Rhein-Main-Gebiet.
                     </p>
                     <p className={styles.text}>
                         Jeder Schaden wird bei uns individuell bewertet: Bevor teuer getauscht oder komplett lackiert wird,

@@ -225,7 +225,7 @@ const Contact = () => {
                             </div>
                             <div className={styles.detailItem}>
                                 <span className={styles.detailLabel}>Einsatzgebiet</span>
-                                <span className={styles.detailValue}>Frankfurt am Main · Wetterau · Rhein-Main-Gebiet</span>
+                                <span className={styles.detailValue}>Frankfurt am Main · Rhein-Main-Gebiet</span>
                             </div>
                         </div>
 

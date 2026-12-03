@@ -51,11 +51,11 @@ function buildAllRoutes() {
             slug: 'galerie',
             priority: '0.8',
             changefreq: 'monthly',
-            title: 'Referenzen & Galerie – Autolackierer Frankfurt',
+            title: 'Referenzen & Galerie – Lackexperte Frankfurt',
             description:
                 'Vorher-Nachher-Referenzen von Beulendoktor Damiko in Frankfurt: Autolackierung, Teillackierung, Smart Repair & lackschadenfreie Dellenentfernung.',
             keywords:
-                'Galerie Autolackierer Frankfurt, Vorher Nachher Autolackierung Frankfurt, Beulendoktor Damiko Referenzen, Smart Repair Ergebnisse Frankfurt',
+                'Galerie Lackexperte Frankfurt, Vorher Nachher Autolackierung Frankfurt, Beulendoktor Damiko Referenzen, Smart Repair Ergebnisse Frankfurt',
             image: '/gallery/arbeit-2-porsche-911.jpg',
             imageAlt: 'Vorher-Nachher-Referenzen für Autolackierung und Dellentechnik in Frankfurt',
             schema: buildGalleryPageSchema([...galleryItems, ...workshopHighlights]),
@@ -103,13 +103,13 @@ function buildAllRoutes() {
     for (const p of regionalPages) {
         routes.push({
             slug: p.slug,
-            priority: p.priority || (p.slug === 'autolackiererei-frankfurt' ? '0.95' : '0.8'),
+            priority: p.priority || (p.slug === 'lackexperte-frankfurt' ? '0.95' : '0.8'),
             changefreq: 'monthly',
             title: p.title,
             description: p.description,
             keywords: p.keywords,
             image: p.image,
-            imageAlt: p.imageAlt || `Autolackierer & Beulendoktor Damiko für ${p.city}`,
+            imageAlt: p.imageAlt || `Lackexperte & Beulendoktor Damiko für ${p.city}`,
             schema: buildRegionalPageSchema(p),
         });
     }

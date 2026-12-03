@@ -8,7 +8,7 @@ const ServicesOverview = () => {
         <section id="leistungen" className={styles.section}>
             <div className={styles.inner}>
                 <div className="reveal">
-                    <span className={styles.kicker}>Autolackierer &amp; Dellentechnik in Frankfurt</span>
+                    <span className={styles.kicker}>Lackexperte &amp; Dellentechnik in Frankfurt</span>
                     <h2 className={styles.heading}>Autolackierung, Smart Repair &amp; Beulendoktor aus einer Hand</h2>
                     <p className={styles.subtitle}>
                         Von der exakten Teillackierung (Stoßstange, Kotflügel, Tür) in unserer Lackierkabine über

@@ -74,12 +74,12 @@ const Hero = () => {
 
                     <p className={styles.kicker}>
                         <span className={styles.kickerLine} aria-hidden="true" />
-                        <span>Seit {BUSINESS_INFO.foundedYear} · Autolackiererei Frankfurt (60433) · Wetterau · Rhein-Main</span>
+                        <span>Seit {BUSINESS_INFO.foundedYear} · Lackexperte Frankfurt (60433) · Rhein-Main</span>
                         <span className={styles.kickerLine} aria-hidden="true" />
                     </p>
 
                     <h1 className={styles.title}>
-                        Autolackierer in Frankfurt – Lackierung, Smart Repair &amp; Beulendoktor
+                        Lackexperte in Frankfurt – Lackierung, Smart Repair &amp; Beulendoktor
                     </h1>
 
                     <p className={styles.description}>

@@ -61,7 +61,15 @@
     }
   ],
   "redirects": [
-    { "source": "/autolackierer-frankfurt", "destination": "/autolackiererei-frankfurt", "permanent": true },
+    { "source": "/beulendoktor-karben", "destination": "/", "permanent": true },
+    { "source": "/beulendoktor-friedrichsdorf", "destination": "/", "permanent": true },
+    { "source": "/beulendoktor-rosbach", "destination": "/", "permanent": true },
+    { "source": "/lackexperte-friedberg", "destination": "/", "permanent": true },
+    { "source": "/beulendoktor-bad-nauheim", "destination": "/", "permanent": true },
+    { "source": "/beulendoktor-wetterau", "destination": "/", "permanent": true },
+    { "source": "/autolackiererei-friedberg", "destination": "/", "permanent": true },
+    { "source": "/autolackierer-frankfurt", "destination": "/lackexperte-frankfurt", "permanent": true },
+    { "source": "/autolackiererei-:city", "destination": "/lackexperte-:city", "permanent": true },
     { "source": "/autolackierung-frankfurt", "destination": "/lackierungen", "permanent": true },
     { "source": "/datenschutzerklaerung", "destination": "/datenschutz", "permanent": true },
     { "source": "/leistungen", "destination": "/lackierungen", "permanent": true },

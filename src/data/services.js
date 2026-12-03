@@ -3,18 +3,18 @@ export const services = [
         slug: 'lackierungen',
         navLabel: 'Lackierungen',
         shortTitle: 'Autolackierungen',
-        kicker: 'Autolackierer Frankfurt · Moderne Lackierkabine',
-        heroTitle: 'Autolackierer & Autolackierung in Frankfurt am Main',
-        shortDesc: 'Hochwertige Teil-, Spot- und Unfalllackierungen vom erfahrenen Autolackierer in Frankfurt mit exakter Farbanpassung.',
+        kicker: 'Lackexperte Frankfurt · Moderne Lackierkabine',
+        heroTitle: 'Lackexperte & Autolackierung in Frankfurt am Main',
+        shortDesc: 'Hochwertige Teil-, Spot- und Unfalllackierungen vom erfahrenen Lackexperten in Frankfurt mit exakter Farbanpassung.',
         seoTitle: 'Autolackierung & Teillackierung Frankfurt | Damiko',
-        seoDescription: 'Ihr Autolackierer in Frankfurt: Teillackierung (Stoßstange, Kotflügel, Tür), Unfalllackierung & Spot Repair in exakter Werkslack-Qualität.',
-        seoKeywords: 'Autolackierer Frankfurt, Autolackierung Frankfurt, Autolackiererei Frankfurt, Auto lackieren Frankfurt, Teillackierung Frankfurt, Stoßstange lackieren Frankfurt, Kotflügel lackieren Frankfurt, Unfalllackierung Frankfurt, Spot Repair Lack',
+        seoDescription: 'Ihr Lackexperte in Frankfurt: Teillackierung (Stoßstange, Kotflügel, Tür), Unfalllackierung & Spot Repair in exakter Werkslack-Qualität.',
+        seoKeywords: 'Lackexperte Frankfurt, Autolackierung Frankfurt, Auto lackieren Frankfurt, Teillackierung Frankfurt, Stoßstange lackieren Frankfurt, Kotflügel lackieren Frankfurt, Unfalllackierung Frankfurt, Spot Repair Lack',
         heroImage: '/images/lackierung-kabine.jpg',
-        heroImageAlt: 'Autolackierer Frankfurt – Fahrzeug in der modernen Lackierkabine bei Beulendoktor Damiko',
+        heroImageAlt: 'Lackexperte Frankfurt – Fahrzeug in der modernen Lackierkabine bei Beulendoktor Damiko',
         secondaryImage: '/images/lackierung-1.jpg',
         secondaryImageAlt: 'Makelloses Ergebnis einer Autolackierung und Teillackierung in Frankfurt durch Damiko',
         highlightBox: 'Teillackierungen einzelner Karosserieteile (z. B. Stoßstange, Kotflügel oder Tür) sind deutlich günstiger als eine Komplettlackierung – oft bereits ab ca. 400–600 €, kleine Stellen per Spot Repair ab ca. 150–250 €.',
-        intro: 'Sie suchen einen zuverlässigen Autolackierer in Frankfurt am Main? Ob Parkrempler an der Stoßstange, tiefer Kratzer an Tür oder Kotflügel, Unfallschaden oder Vorbereitung für Leasingrückgabe und Wiederverkauf: Wir lackieren in Frankfurt-Nord (60433) gezielt betroffene Bauteile oder komplette Fahrzeuge mit exakter Farbtonbestimmung in der modernen Lackierkabine.',
+        intro: 'Sie suchen einen zuverlässigen Lackexperten in Frankfurt am Main? Ob Parkrempler an der Stoßstange, tiefer Kratzer an Tür oder Kotflügel, Unfallschaden oder Vorbereitung für Leasingrückgabe und Wiederverkauf: Wir lackieren in Frankfurt-Nord (60433) gezielt betroffene Bauteile oder komplette Fahrzeuge mit exakter Farbtonbestimmung in der modernen Lackierkabine.',
         bullets: [
             'Exakte Farbton-Bestimmung für Uni-, Metallic-, Perlmutt- und Sonderlacke aller Marken',
             'Teil- und Beilackierungen (Stoßstange, Kotflügel, Türen, Motorhaube, Spiegelkappen)',
@@ -91,13 +91,13 @@ export const services = [
             },
         ],
         seoParagraphs: [
-            'Als erfahrener Autolackierer in Frankfurt am Main (Hagebuttenweg 2, 60433 Frankfurt-Nord) verbinden wir klassisches Lackierhandwerk mit moderner Smart-Repair- und Dellentechnik. Das hat für Sie einen entscheidenden Vorteil: Wir empfehlen niemals unnötige Komplettlackierungen oder teure Neuteile, wenn eine präzise Teillackierung oder Spot Repair das identische optische Ergebnis zu deutlich geringeren Kosten liefert.',
+            'Als erfahrener Lackexperte in Frankfurt am Main (Hagebuttenweg 2, 60433 Frankfurt-Nord) verbinden wir langjährige Lackiererfahrung mit moderner Smart-Repair- und Dellentechnik. Das hat für Sie einen entscheidenden Vorteil: Wir empfehlen niemals unnötige Komplettlackierungen oder teure Neuteile, wenn eine präzise Teillackierung oder Spot Repair das identische optische Ergebnis zu deutlich geringeren Kosten liefert.',
             'Besonders im dichten Stadtverkehr und engen Parkhäusern in Frankfurt – vom Nordend, Bornheim und Westend über Sachsenhausen und Bockenheim bis nach Frankfurter Berg, Preungesheim und Kalbach-Riedberg – sind Lackschäden an Stoßstange, Tür oder Kotflügel schnell passiert. Eine rechtzeitige Lackierung schützt das Metall zuverlässig vor Rost und bewahrt den Wiederverkaufs- bzw. Leasingwert Ihres Fahrzeugs.',
             'Ob Privatfahrzeug, Firmenwagen, Leasingrückläufer oder Premium-Fahrzeug (z. B. Porsche, Audi, BMW, Mercedes, VW): Senden Sie uns einfach Fotos Ihres Lackschadens per WhatsApp an 0151 40 3333 75 oder über unser Kontaktformular. Sie erhalten kurzfristig eine ehrliche, transparente Einschätzung.',
         ],
         faqs: [
             {
-                q: 'Was kostet eine Teillackierung beim Autolackierer in Frankfurt?',
+                q: 'Was kostet eine Teillackierung beim Lackexperten in Frankfurt?',
                 a: 'Eine fachgerechte Teillackierung eines einzelnen Bauteils (z. B. Stoßstange, Kotflügel oder Tür) liegt je nach Größe, Vorarbeit und Lacktyp häufig bei ca. 400 € bis 600 €. Bei kleineren, lokal begrenzten Kratzern ist oft auch günstigeres Spot Repair ab ca. 150 € bis 250 € möglich.',
             },
             {
@@ -130,15 +130,15 @@ export const services = [
         heroTitle: 'Mobiler Kfz-Ausbeulservice & Beulendoktor Frankfurt – Dellen entfernen ohne Lackieren',
         shortDesc: 'Seit 2014 entfernen wir Park-, Tür- und Hageldellen lackschadenfrei in Frankfurt – mit bis zu 75 % Kostenersparnis.',
         seoTitle: 'Beulendoktor Frankfurt & Mobiler Ausbeulservice | Damiko',
-        seoDescription: 'Lackschadenfreie Dellenentfernung (PDR) in Frankfurt, Wetterau & Rhein-Main. Bis zu 75 % günstiger als Neuteil & Lackierung – Originallack bleibt erhalten.',
-        seoKeywords: 'Beulendoktor Frankfurt, Mobiler Ausbeulservice Frankfurt, Dellen entfernen ohne Lackieren Frankfurt, PDR Dellentechnik, Parkdelle entfernen Frankfurt Wetterau',
+        seoDescription: 'Lackschadenfreie Dellenentfernung (PDR) in Frankfurt & Rhein-Main. Bis zu 75 % günstiger als Neuteil & Lackierung – Originallack bleibt erhalten.',
+        seoKeywords: 'Beulendoktor Frankfurt, Mobiler Ausbeulservice Frankfurt, Dellen entfernen ohne Lackieren Frankfurt, PDR Dellentechnik, Parkdelle entfernen Frankfurt',
         heroImage: '/gallery/arbeit-2-porsche-911.jpg',
         heroImageAlt: 'Lackschadenfreie Dellenentfernung an einem Porsche 911 durch Beulendoktor Damiko in Frankfurt',
         secondaryImage: '/images/damiko-hero-shield.png',
         secondaryImageAlt: 'Beulendoktor Damiko Dellentechnik-Spezialist mit Ausbeulwerkzeug',
         secondaryContain: true,
         highlightBox: 'Bis zu 75 % Kostenersparnis gegenüber herkömmlicher Instandsetzung mit Teiletausch und Neulackierung – bei vollem Erhalt des Originallacks.',
-        intro: 'Seit 2014 ist Beulendoktor Damiko Ihr mobiler Spezialist für lackschadenfreie Dellentechnik im Raum Frankfurt am Main, Wetterau und im gesamten Rhein-Main-Gebiet. Mit speziellen Ausbeulhebeln und Klebetechnik massieren wir Dellen präzise aus dem Blech – ganz ohne Spachtel oder Neulack.',
+        intro: 'Seit 2014 ist Beulendoktor Damiko Ihr mobiler Spezialist für lackschadenfreie Dellentechnik im Raum Frankfurt am Main und im gesamten Rhein-Main-Gebiet. Mit speziellen Ausbeulhebeln und Klebetechnik massieren wir Dellen präzise aus dem Blech – ganz ohne Spachtel oder Neulack.',
         bullets: [
             'Kein Spachteln, kein Schleifen, kein Farbunterschied – der Originallack bleibt erhalten',
             'Hersteller-Korrosionsschutzgarantie bleibt vollständig bestehen',
@@ -157,7 +157,7 @@ export const services = [
             },
             {
                 title: 'Mobiler Vor-Ort-Service',
-                text: 'Wir beraten Sie unkompliziert und kommen nach Absprache auch mobil im Raum Frankfurt, Wetterau und Rhein-Main zu Ihnen.',
+                text: 'Wir beraten Sie unkompliziert und kommen nach Absprache auch mobil im Raum Frankfurt und Rhein-Main zu Ihnen.',
             },
             {
                 title: 'Perfekt für Leasing & Versicherung',
@@ -166,7 +166,7 @@ export const services = [
         ],
         seoParagraphs: [
             'Ob auf dem Supermarktparkplatz, im engen Frankfurter Parkhaus oder durch herabfallende Äste: Eine Delle im Blech ist schnell passiert. Mit moderner Ausbeultechnik ohne Lackieren lassen sich solche Schäden meist innerhalb kurzer Zeit rückstandslos beseitigen.',
-            'Und falls der Lack an der Delle doch beschädigt oder geplatzt ist? Als Autolackierer und Beulendoktor unter einem Dach übernehmen wir nahtlos auch die passende Spot-Repair- oder Teillackierung – ohne dass Sie zwei verschiedene Werkstätten aufsuchen müssen.',
+            'Und falls der Lack an der Delle doch beschädigt oder geplatzt ist? Als Lackexperte und Beulendoktor unter einem Dach übernehmen wir nahtlos auch die passende Spot-Repair- oder Teillackierung – ohne dass Sie zwei verschiedene Werkstätten aufsuchen müssen.',
         ],
         faqs: [
             {
@@ -194,7 +194,7 @@ export const services = [
         seoDescription: 'Smart Repair & Spot Repair in Frankfurt: Kratzer, Steinschläge, Stoßstangen-Schrammen und kleine Dellen schnell, fair & umweltschonend entfernen.',
         seoKeywords: 'Smart Repair Frankfurt, Spot Repair Frankfurt, Kratzer entfernen Auto Frankfurt, Steinschlag reparieren Frankfurt, Lackschaden günstig reparieren Frankfurt',
         heroImage: '/images/smart-repair-1.jpg',
-        heroImageAlt: 'Autolackierer führt präzises Smart Repair mit Lackierpistole in Frankfurt durch',
+        heroImageAlt: 'Lackexperte führt präzises Smart Repair mit Lackierpistole in Frankfurt durch',
         secondaryImage: '/images/smart-repair-2.jpg',
         secondaryImageAlt: 'Feinarbeit beim Spot Repair an einem Fahrzeugbauteil bei Damiko Frankfurt',
         highlightBox: 'Smart Repair repariert gezielt nur die beschädigte Stelle – oft bereits ab ca. 150–250 €, deutlich günstiger und schneller als der Austausch ganzer Bauteile.',
@@ -225,7 +225,7 @@ export const services = [
             },
         ],
         seoParagraphs: [
-            'Smart Repair („Small to Medium Area Repair Techniques“) kombiniert moderne Werkzeuge, Spezialmaterialien und jahrelange Erfahrung als Autolackierer. Statt große Flächen abzuschleifen oder Teile zu ersetzen, wird exakt der betroffene Bereich instandgesetzt.',
+            'Smart Repair („Small to Medium Area Repair Techniques“) kombiniert moderne Werkzeuge, Spezialmaterialien und jahrelange Erfahrung als Lackexperte. Statt große Flächen abzuschleifen oder Teile zu ersetzen, wird exakt der betroffene Bereich instandgesetzt.',
             'Ob Privatfahrzeug, Firmenwagen oder Leasingfahrzeug in Frankfurt und Rhein-Main: Wir beraten Sie ehrlich, ob Smart Repair bei Ihrem Schaden das perfekte Ergebnis liefert oder eine Teillackierung sinnvoller ist.',
         ],
         faqs: [
@@ -315,14 +315,14 @@ export const services = [
         heroTitle: 'Hagelschäden in Frankfurt professionell beseitigen – inkl. Gutachter-Service',
         shortDesc: 'Schonende Hagelschaden-Reparatur an Dach, Motorhaube & Kotflügeln – mit direkter Unterstützung über Kfz-Gutachter DK.',
         seoTitle: 'Hagelschaden Reparatur Frankfurt | Beulendoktor Damiko',
-        seoDescription: 'Hagelschaden-Beseitigung ohne Lackieren in Frankfurt, Wetterau & Rhein-Main: Teilkasko-anerkannt & in Kooperation mit Kfz-Gutachter DK.',
-        seoKeywords: 'Hagelschaden reparieren Frankfurt, Beulendoktor Hagelschaden Frankfurt, Teilkasko Hagelschaden Auto, Dellentechnik Hagel Wetterau',
+        seoDescription: 'Hagelschaden-Beseitigung ohne Lackieren in Frankfurt & Rhein-Main: Teilkasko-anerkannt & in Kooperation mit Kfz-Gutachter DK.',
+        seoKeywords: 'Hagelschaden reparieren Frankfurt, Beulendoktor Hagelschaden Frankfurt, Teilkasko Hagelschaden Auto, Dellentechnik Hagel Rhein-Main',
         heroImage: '/gallery/arbeit-1-vw-id.jpg',
         heroImageAlt: 'Präzise Dellen- und Hagelschadenanalyse unter speziellem Lichtboard in Frankfurt',
         secondaryImage: '/gallery/arbeit-4-audi-gelb.jpg',
         secondaryImageAlt: 'Vorher-Nachher-Ergebnis einer Karosserie- und Delleninstandsetzung bei Damiko',
         highlightBox: 'Hagelschäden sind in der Regel über Ihre Teilkaskoversicherung abgedeckt – ohne Rückstufung Ihres Schadenfreiheitsrabatts! Zusammenarbeit mit Kfz-Gutachter DK.',
-        intro: 'Ein kräftiges Unwetter reicht aus, um Dach, Motorhaube, Kotflügel und Seitenwände mit Dutzenden Dellen zu übersäen. Mit unserer speziellen Hagel- und Dellentechnik entfernen wir Hagelschäden in Frankfurt und der Wetterau schonend, präzise und ohne unnötigen Wertverlust.',
+        intro: 'Ein kräftiges Unwetter reicht aus, um Dach, Motorhaube, Kotflügel und Seitenwände mit Dutzenden Dellen zu übersäen. Mit unserer speziellen Hagel- und Dellentechnik entfernen wir Hagelschäden in Frankfurt und Umgebung schonend, präzise und ohne unnötigen Wertverlust.',
         bullets: [
             'Lackschadenfreie Beseitigung einzelner bis hunderter Hageldellen',
             'Erhalt des Original-Werkslacks – kein Wertverlust durch Neulackierung',
@@ -378,7 +378,7 @@ export const services = [
         secondaryImage: '/images/aufbereitung-1.jpg',
         secondaryImageAlt: 'Maschinelle Lackpolitur mit hochwertigen Pflegemitteln bei Damiko Frankfurt',
         highlightBox: 'Der ideale Abschluss nach Dellenentfernung oder Autolackierung – für maximalen Tiefenglanz und spürbar höheren Wiederverkaufswert.',
-        intro: 'Ein gepflegter Lack und ein sauberer Innenraum entscheiden beim ersten Eindruck. Wir kombinieren unsere Expertise als Autolackierer und Beulendoktor mit hochwertiger Fahrzeugaufbereitung – schonend, gründlich und exakt auf den Zustand Ihres Lacks abgestimmt.',
+        intro: 'Ein gepflegter Lack und ein sauberer Innenraum entscheiden beim ersten Eindruck. Wir kombinieren unsere Expertise als Lackexperte und Beulendoktor mit hochwertiger Fahrzeugaufbereitung – schonend, gründlich und exakt auf den Zustand Ihres Lacks abgestimmt.',
         bullets: [
             'Schonende Handwäsche ohne Waschstraßen-Mikrokratzer',
             'Maschinelle Lackpolitur zur Entfernung von Swirls, Grauschleier & Hologrammen',

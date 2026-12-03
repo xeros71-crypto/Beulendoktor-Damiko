@@ -71,8 +71,7 @@ const Footer = () => {
                     <p className={styles.title}>Über Damiko</p>
                     <p className={styles.text}>
                         Seit {BUSINESS_INFO.foundedYear} Ihr Spezialist für Autolackierungen, Smart Repair,
-                        lackschadenfreie Dellentechnik, Hagelschäden und Leasingrückläufer in Frankfurt am Main,
-                        der Wetterau und im gesamten Rhein-Main-Gebiet.
+                        lackschadenfreie Dellentechnik, Hagelschäden und Leasingrückläufer in Frankfurt am Main und im gesamten Rhein-Main-Gebiet.
                     </p>
                     <p className={styles.partnerBadge}>{BUSINESS_INFO.partnerNote}</p>
                 </div>

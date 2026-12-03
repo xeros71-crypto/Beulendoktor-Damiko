@@ -1,12 +1,10 @@
 import { coreRegionalPages } from './regional/coreRegions.js';
-import { northWetterauPages } from './regional/northWetterau.js';
 import { westTaunusPages } from './regional/westTaunus.js';
 import { southOffenbachPages } from './regional/southOffenbach.js';
 import { eastMainKinzigPages } from './regional/eastMainKinzig.js';
 
 export const regionalPages = [
     ...coreRegionalPages,
-    ...northWetterauPages,
     ...westTaunusPages,
     ...southOffenbachPages,
     ...eastMainKinzigPages,
@@ -17,11 +15,6 @@ export const REGIONAL_GROUPS = [
         id: 'kerngebiet',
         label: 'Frankfurt & Kerngebiet',
         pages: coreRegionalPages,
-    },
-    {
-        id: 'norden',
-        label: 'Norden & Wetterau',
-        pages: northWetterauPages,
     },
     {
         id: 'westen',

@@ -69,11 +69,10 @@ Das visuelle System basiert auf einem dunklen **Showroom-Luxury-Theme** (Obsidia
 
 ### Regionale Local-SEO-Landingpages im 30-km-Umkreis um Frankfurt (28)
 Modular verwaltet unter `src/data/regional/` mit jeweils 100 % einzigartigen Texten, lokalen Schadenfällen, Anfahrts-/PLZ-Fakten, Ortsteil-Listen, individuellen FAQs und geografischer Nachbar-Verlinkung:
-- **Frankfurt & Kerngebiet (8)** (`coreRegions.js`): `/autolackiererei-frankfurt`, `/autolackiererei-bad-homburg`, `/autolackiererei-oberursel`, `/autolackiererei-eschborn`, `/beulendoktor-bad-vilbel`, `/beulendoktor-wetterau`, `/beulendoktor-offenbach`, `/smart-repair-rhein-main`
-- **Norden & Wetterau (5)** (`northWetterau.js`): `/beulendoktor-karben`, `/beulendoktor-friedrichsdorf`, `/beulendoktor-rosbach`, `/autolackiererei-friedberg`, `/beulendoktor-bad-nauheim`
-- **Taunus & Westen (7)** (`westTaunus.js`): `/autolackiererei-kronberg`, `/beulendoktor-koenigstein`, `/smart-repair-schwalbach`, `/autolackiererei-bad-soden`, `/beulendoktor-kelkheim`, `/beulendoktor-hofheim`, `/smart-repair-hattersheim`
-- **Süden & Kreis Offenbach (5)** (`southOffenbach.js`): `/autolackiererei-neu-isenburg`, `/beulendoktor-dreieich`, `/smart-repair-langen`, `/beulendoktor-kelsterbach`, `/beulendoktor-dietzenbach`
-- **Osten & Main-Kinzig (3)** (`eastMainKinzig.js`): `/autolackiererei-maintal`, `/autolackiererei-hanau`, `/beulendoktor-muehlheim`
+- **Frankfurt & Kerngebiet (7)** (`coreRegions.js`): `/lackexperte-frankfurt`, `/lackexperte-bad-homburg`, `/lackexperte-oberursel`, `/lackexperte-eschborn`, `/beulendoktor-bad-vilbel`, `/beulendoktor-offenbach`, `/smart-repair-rhein-main`
+- **Taunus & Westen (7)** (`westTaunus.js`): `/lackexperte-kronberg`, `/beulendoktor-koenigstein`, `/smart-repair-schwalbach`, `/lackexperte-bad-soden`, `/beulendoktor-kelkheim`, `/beulendoktor-hofheim`, `/smart-repair-hattersheim`
+- **Süden & Kreis Offenbach (5)** (`southOffenbach.js`): `/lackexperte-neu-isenburg`, `/beulendoktor-dreieich`, `/smart-repair-langen`, `/beulendoktor-kelsterbach`, `/beulendoktor-dietzenbach`
+- **Osten & Main-Kinzig (3)** (`eastMainKinzig.js`): `/lackexperte-maintal`, `/lackexperte-hanau`, `/beulendoktor-muehlheim`
 
 ### Rechtliches & Verwaltung (3, `noindex`)
 - `/impressum` – Anbieterkennzeichnung
