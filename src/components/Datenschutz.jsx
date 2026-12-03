@@ -19,9 +19,11 @@ const Datenschutz = () => {
                 <h2>1. Verantwortlicher</h2>
                 <p>
                     <strong>{BUSINESS_INFO.name} / {BUSINESS_INFO.legalName}</strong><br />
+                    Inhaber: {BUSINESS_INFO.ownerName}<br />
                     {BUSINESS_INFO.street}<br />
                     {BUSINESS_INFO.postalCode} {BUSINESS_INFO.city}<br />
-                    Telefon: <a href={BUSINESS_INFO.phoneHref}>{BUSINESS_INFO.phoneDisplay}</a>
+                    Telefon: <a href={BUSINESS_INFO.phoneHref}>{BUSINESS_INFO.phoneDisplay}</a><br />
+                    E-Mail: <a href={`mailto:${BUSINESS_INFO.email}`}>{BUSINESS_INFO.email}</a>
                 </p>
 
                 <h2>2. Hosting &amp; Bereitstellung (Vercel)</h2>

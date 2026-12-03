@@ -19,6 +19,7 @@ const Impressum = () => {
                 <h2>Angaben gemäß § 5 DDG</h2>
                 <p>
                     <strong>{BUSINESS_INFO.name} / {BUSINESS_INFO.legalName}</strong><br />
+                    Inhaber: {BUSINESS_INFO.ownerName}<br />
                     {BUSINESS_INFO.street}<br />
                     {BUSINESS_INFO.postalCode} {BUSINESS_INFO.city}
                 </p>
@@ -26,6 +27,7 @@ const Impressum = () => {
                 <h2>Kontakt</h2>
                 <p>
                     Telefon: <a href={BUSINESS_INFO.phoneHref}>{BUSINESS_INFO.phoneDisplay}</a><br />
+                    E-Mail: <a href={`mailto:${BUSINESS_INFO.email}`}>{BUSINESS_INFO.email}</a><br />
                     Hinweis: {BUSINESS_INFO.appointmentNote}.
                 </p>
 

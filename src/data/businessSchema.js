@@ -7,6 +7,8 @@ export const DEFAULT_OG_IMAGE_ALT = 'Autolackierer Frankfurt – Fahrzeug in der
 export const BUSINESS_INFO = {
     name: 'Beulendoktor Damiko',
     legalName: 'Damiko Dellentechnik',
+    ownerName: 'Jovan Kontic',
+    email: 'damiko@web.de',
     tagline: 'Autolackierer · Autolackierung · Smart Repair · Dellentechnik · Leasingrückläufer',
     foundedYear: 2014,
     street: 'Hagebuttenweg 2',
