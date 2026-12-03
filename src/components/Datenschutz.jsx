@@ -73,8 +73,15 @@ const Datenschutz = () => {
                     Kontaktformular (Art. 6 Abs. 1 lit. f DSGVO).
                 </p>
                 <p>
-                    Ihre Daten werden gelöscht, sobald sie für die Bearbeitung Ihrer Anfrage nicht mehr erforderlich sind und keine
-                    gesetzlichen Aufbewahrungspflichten entgegenstehen.
+                    <strong>E-Mail-Postfach (WEB.DE):</strong> Die Benachrichtigung über Ihre Anfrage geht in unser Postfach
+                    bei WEB.DE (1&amp;1 Mail &amp; Media GmbH, Deutschland). Dort wird auch unsere weitere E-Mail-Korrespondenz
+                    mit Ihnen verarbeitet.
+                </p>
+                <p>
+                    <strong>Speicherdauer:</strong> Anfragen löschen wir in unserer Datenbank spätestens 6 Monate nach Eingang.
+                    E-Mails in unserem Postfach löschen wir nach 6 Monaten, wenn aus der Anfrage kein Auftrag entsteht. Kommt
+                    ein Auftrag zustande, bewahren wir die dazugehörigen Unterlagen so lange auf, wie es die gesetzlichen
+                    handels- und steuerrechtlichen Aufbewahrungspflichten vorschreiben.
                 </p>
 
                 <h2>5. Kontaktaufnahme per Telefon &amp; WhatsApp sowie Social-Media-Links</h2>

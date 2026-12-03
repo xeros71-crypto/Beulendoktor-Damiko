@@ -1,6 +1,9 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "crons": [
+    { "path": "/api/cleanup", "schedule": "0 3 * * *" }
+  ],
   "headers": [
     {
       "source": "/assets/(.*)",

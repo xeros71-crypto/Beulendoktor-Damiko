@@ -8,6 +8,10 @@ const MIN_FILL_TIME_MS = 2000;
 const MAX_TOKEN_AGE_MS = 2 * 60 * 60 * 1000; // 2 hours
 const MAX_FUTURE_SKEW_MS = 5000;
 
+// Löschfrist laut Datenschutzerklärung: spätestens 6 Monate nach Eingang.
+// Gelöscht wird durch den täglichen Cronjob api/cleanup.js (benötigt CRON_SECRET).
+const INQUIRY_RETENTION_MS = 180 * 24 * 60 * 60 * 1000;
+
 // In-memory fast pre-filter (per warm serverless instance)
 const MEMORY_POST_WINDOW_MS = 15 * 60 * 1000;
 const MEMORY_POST_MAX = 6;
@@ -866,6 +870,7 @@ export default async function handler(req, res) {
                     message,
                     source: 'damiko.de',
                     createdAt: new Date().toISOString(),
+                    expiresAt: Timestamp.fromMillis(Date.now() + INQUIRY_RETENTION_MS),
                 });
                 firestoreSaved = true;
             } catch (dbError) {

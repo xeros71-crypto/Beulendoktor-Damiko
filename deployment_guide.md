@@ -28,8 +28,9 @@ Für das Kontaktformular (`api/contact.js`) müssen in den Vercel Project Settin
 | `ADMIN_SESSION_SECRET` | Optional | Zusätzliches Zufalls-Secret für die HMAC-Signatur der Admin-Session-Cookies |
 | `ALLOWED_ORIGINS` | Optional | Kommagetrennte erlaubte Origins (z. B. `https://damiko.de,https://www.damiko.de`) |
 | `CONTACT_TOKEN_SECRET` | Optional | Eigenes Zufalls-Secret (mind. 32 Zeichen) für signierte Anti-Bot-Formular-Tokens (wird sonst automatisch sicher aus `RESEND_API_KEY` abgeleitet) |
+| `CRON_SECRET` | Ja | Zufallswert (mind. 16 Zeichen) für den täglichen Aufräum-Job `/api/cleanup`; ohne ihn wird nichts gelöscht |
 
-> **Firestore-Tipp (TTL):** In Firebase Firestore empfiehlt sich eine Time-to-Live (TTL) Policy auf das Feld `expiresAt` für die Collections `_rate_limits` und `_contact_nonces`, damit abgelaufene Rate-Limit- und Anti-Replay-Einträge automatisch bereinigt werden.
+> **Automatisches Löschen:** Der Vercel-Cronjob `/api/cleanup` (täglich, siehe `vercel.json`) löscht in `inquiries`, `_rate_limits` und `_contact_nonces` alle Einträge mit abgelaufenem `expiresAt`. Anfragen erhalten eine Frist von 180 Tagen. Firestore-TTL wird nicht genutzt, weil sie eine aktivierte Abrechnung voraussetzt.
 
 ## 3. GitHub & Vercel verbinden
 
