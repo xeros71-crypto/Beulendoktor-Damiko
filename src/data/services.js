@@ -2,17 +2,17 @@ export const services = [
     {
         slug: 'lackierungen',
         navLabel: 'Lackierungen',
-        shortTitle: 'Autolackierungen',
+        shortTitle: 'Lackreparaturen',
         kicker: 'Lackexperte Frankfurt · Moderne Lackierkabine',
-        heroTitle: 'Lackexperte & Autolackierung in Frankfurt am Main',
+        heroTitle: 'Lackexperte & Lackreparatur in Frankfurt am Main',
         shortDesc: 'Hochwertige Teil-, Spot- und Unfalllackierungen vom erfahrenen Lackexperten in Frankfurt mit exakter Farbanpassung.',
-        seoTitle: 'Autolackierung & Teillackierung Frankfurt | Damiko',
+        seoTitle: 'Lackreparatur & Teillackierung Frankfurt | Damiko',
         seoDescription: 'Ihr Lackexperte in Frankfurt: Teillackierung (Stoßstange, Kotflügel, Tür), Unfalllackierung & Spot Repair in exakter Werkslack-Qualität.',
-        seoKeywords: 'Lackexperte Frankfurt, Autolackierung Frankfurt, Auto lackieren Frankfurt, Teillackierung Frankfurt, Stoßstange lackieren Frankfurt, Kotflügel lackieren Frankfurt, Unfalllackierung Frankfurt, Spot Repair Lack',
+        seoKeywords: 'Lackexperte Frankfurt, Lackreparatur Frankfurt, Auto lackieren Frankfurt, Teillackierung Frankfurt, Stoßstange lackieren Frankfurt, Kotflügel lackieren Frankfurt, Unfalllackierung Frankfurt, Spot Repair Lack',
         heroImage: '/images/lackierung-kabine.jpg',
         heroImageAlt: 'Lackexperte Frankfurt – Fahrzeug in der modernen Lackierkabine bei Beulendoktor Damiko',
         secondaryImage: '/images/lackierung-1.jpg',
-        secondaryImageAlt: 'Makelloses Ergebnis einer Autolackierung und Teillackierung in Frankfurt durch Damiko',
+        secondaryImageAlt: 'Makelloses Ergebnis einer Lackreparatur und Teillackierung in Frankfurt durch Damiko',
         highlightBox: 'Teillackierungen einzelner Karosserieteile (z. B. Stoßstange, Kotflügel oder Tür) sind deutlich günstiger als eine Komplettlackierung – oft bereits ab ca. 400–600 €, kleine Stellen per Spot Repair ab ca. 150–250 €.',
         intro: 'Sie suchen einen zuverlässigen Lackexperten in Frankfurt am Main? Ob Parkrempler an der Stoßstange, tiefer Kratzer an Tür oder Kotflügel, Unfallschaden oder Vorbereitung für Leasingrückgabe und Wiederverkauf: Wir lackieren in Frankfurt-Nord (60433) gezielt betroffene Bauteile oder komplette Fahrzeuge mit exakter Farbtonbestimmung in der modernen Lackierkabine.',
         bullets: [
@@ -109,7 +109,7 @@ export const services = [
                 a: 'Nein – durch exakte Farbtonbestimmung (auch bei anspruchsvollen Metallic-, Perlmutt- und Mehrschichtlacken) sowie fachgerechtes Beilackieren in die angrenzende Fläche erzielen wir einen nahtlosen Übergang zum Originallack.',
             },
             {
-                q: 'Wie lange dauert eine Autolackierung in Frankfurt?',
+                q: 'Wie lange dauert eine Lackreparatur in Frankfurt?',
                 a: 'Kleinere Spot-Repair-Arbeiten sind oft innerhalb eines Werktags erledigt. Eine klassische Teillackierung mit Vorarbeit, Kabinenlackierung und Trocknung dauert in der Regel 1 bis 3 Werktage – den genauen Zeitplan nennen wir Ihnen vorab.',
             },
             {
@@ -249,7 +249,7 @@ export const services = [
         shortTitle: 'Leasingrückläufer-Service',
         kicker: 'Sorglos-Service vor der Rückgabe · Frankfurt',
         heroTitle: 'Leasingrückläufer-Service Frankfurt – Teure Nachzahlungen vermeiden',
-        shortDesc: 'Komplette Aufbereitung, Smart Repair, Autolackierung, Dellenentfernung & Hol- und Bringservice vor Ihrer Leasingrückgabe.',
+        shortDesc: 'Komplette Aufbereitung, Smart Repair, Lackreparatur, Dellenentfernung & Hol- und Bringservice vor Ihrer Leasingrückgabe.',
         seoTitle: 'Leasingrückläufer Aufbereitung Frankfurt | Damiko',
         seoDescription: 'Stressfreie Leasingrückgabe in Frankfurt & Rhein-Main: Kostenvoranschlag, Ausbeulen, Lackierung & Aufbereitung inkl. Hol- & Bringservice.',
         seoKeywords: 'Leasingrückläufer Frankfurt, Leasingrückgabe vorbereiten Frankfurt, Smart Repair Leasing Frankfurt, Beulendoktor Leasing, Hol und Bringservice Frankfurt',
@@ -377,7 +377,7 @@ export const services = [
         heroImageAlt: 'Hochglanzpolitur und Lackveredelung an einem modernen Fahrzeug in Frankfurt',
         secondaryImage: '/images/aufbereitung-1.jpg',
         secondaryImageAlt: 'Maschinelle Lackpolitur mit hochwertigen Pflegemitteln bei Damiko Frankfurt',
-        highlightBox: 'Der ideale Abschluss nach Dellenentfernung oder Autolackierung – für maximalen Tiefenglanz und spürbar höheren Wiederverkaufswert.',
+        highlightBox: 'Der ideale Abschluss nach Dellenentfernung oder Lackreparatur – für maximalen Tiefenglanz und spürbar höheren Wiederverkaufswert.',
         intro: 'Ein gepflegter Lack und ein sauberer Innenraum entscheiden beim ersten Eindruck. Wir kombinieren unsere Expertise als Lackexperte und Beulendoktor mit hochwertiger Fahrzeugaufbereitung – schonend, gründlich und exakt auf den Zustand Ihres Lacks abgestimmt.',
         bullets: [
             'Schonende Handwäsche ohne Waschstraßen-Mikrokratzer',
@@ -401,7 +401,7 @@ export const services = [
             },
         ],
         seoParagraphs: [
-            'Vor einer Politur oder Versiegelung empfiehlt sich immer ein kritischer Blick auf kleine Dellen und Lackmacken. Weil bei Beulendoktor Damiko in Frankfurt Autolackierung, Dellentechnik und Fahrzeugaufbereitung unter einem Dach zusammenspielen, erhalten Sie ein stimmiges Gesamtergebnis ohne doppelte Wege.',
+            'Vor einer Politur oder Versiegelung empfiehlt sich immer ein kritischer Blick auf kleine Dellen und Lackmacken. Weil bei Beulendoktor Damiko in Frankfurt Lackreparatur, Dellentechnik und Fahrzeugaufbereitung unter einem Dach zusammenspielen, erhalten Sie ein stimmiges Gesamtergebnis ohne doppelte Wege.',
         ],
         faqs: [
             {

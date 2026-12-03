@@ -16,11 +16,11 @@ export const westTaunusPages = [
         serviceMode: 'Werkstatt & diskreter Hol-/Bringservice',
         title: 'Lackexperte & Beulendoktor Kronberg im Taunus | Damiko',
         description:
-            'Präzise Autolackierung, lackschadenfreie Dellentechnik & Premium-Aufbereitung für Kronberg im Taunus (61476). Exakte Sonderlacke & Hol-/Bringservice!',
+            'Präzise Lackreparatur, lackschadenfreie Dellentechnik & Premium-Aufbereitung für Kronberg im Taunus (61476). Exakte Sonderlacke & Hol-/Bringservice!',
         keywords:
             'Lackexperte Kronberg, Lackexperte Kronberg im Taunus, Beulendoktor Kronberg, Smart Repair Kronberg, Dellen entfernen Kronberg, 61476 Kronberg',
         image: '/gallery/arbeit-2-porsche-911.jpg',
-        imageAlt: 'Hochwertige Autolackierung und Dellentechnik an einem Sportwagen für Kronberg im Taunus',
+        imageAlt: 'Hochwertige Lackreparatur und Dellentechnik an einem Sportwagen für Kronberg im Taunus',
         kicker: 'Vordertaunus · PLZ 61476 · ca. 16 Min. über B455',
         heroHeading: 'Lackexperte & Dellentechnik für Kronberg im Taunus',
         intro: 'In Kronberg, Schönberg und Oberhöchstadt gehören anspruchsvolle Sportwagen, Premium-Limousinen und gepflegte SUV zum Straßenbild. Beulendoktor Damiko ist Ihr persönlicher Ansprechpartner für makellose Teil- und Sonderlackierungen, spurlose PDR-Dellentechnik ohne Wertverlust sowie diskreten Hol- und Bringservice direkt bis vor Ihre Garage.',
@@ -126,14 +126,14 @@ export const westTaunusPages = [
         serviceMode: 'Werkstatt & Hol-/Bringservice',
         title: 'Beulendoktor & Lackexperte Königstein im Taunus | Damiko',
         description:
-            'Beulendoktor, Autolackierung & Smart Repair für Königstein im Taunus (61462): Lackschadenfreies Ausbeulen, Premium-Lackierung & Hol-/Bringservice!',
+            'Beulendoktor, Lackreparatur & Smart Repair für Königstein im Taunus (61462): Lackschadenfreies Ausbeulen, Premium-Lackierung & Hol-/Bringservice!',
         keywords:
             'Beulendoktor Königstein, Lackexperte Königstein im Taunus, Smart Repair Königstein, Lackexperte Königstein, Falkenstein, Mammolshain, 61462 Königstein',
         image: '/gallery/arbeit-5-porsche-cayenne.jpg',
         imageAlt: 'Gepflegtes Premium-SUV nach Lack- und Dellenservice für Königstein im Taunus',
         kicker: 'Hochtaunus · PLZ 61462 · ca. 20 Min. über B455',
         heroHeading: 'Beulendoktor & Lackexperte für Königstein im Taunus',
-        intro: 'Zwischen Falkenstein, Mammolshain, Schneidhain und der Königsteiner Innenstadt fordern kurvige Taunusstraßen, enge Hofeinfahrten und winterlicher Streusplitt Fahrzeuglack und Karosserie heraus. Beulendoktor Damiko sorgt mit lackschadenfreier Dellentechnik, präziser Autolackierung und persönlichem Hol- und Bringservice für nachhaltigen Werterhalt.',
+        intro: 'Zwischen Falkenstein, Mammolshain, Schneidhain und der Königsteiner Innenstadt fordern kurvige Taunusstraßen, enge Hofeinfahrten und winterlicher Streusplitt Fahrzeuglack und Karosserie heraus. Beulendoktor Damiko sorgt mit lackschadenfreier Dellentechnik, präziser Lackreparatur und persönlichem Hol- und Bringservice für nachhaltigen Werterhalt.',
         highlightBox:
             'Ideal für Oberklasse-, SUV- und Familienfahrzeuge aus Königstein: Originaler Lack-Erhalt durch PDR-Technik sowie makellose Steinschlag- und Teillackierungen.',
         highlightsHeading: 'Was Fahrzeughalter in Königstein an uns schätzen',
@@ -350,7 +350,7 @@ export const westTaunusPages = [
         keywords:
             'Lackexperte Bad Soden, Lackexperte Bad Soden am Taunus, Beulendoktor Bad Soden, Smart Repair Bad Soden, Neuenhain, Altenhain, 65812 Bad Soden',
         image: '/images/lackierung-kabine.jpg',
-        imageAlt: 'Fachgerechte Autolackierung in der Lackierkabine für Kunden aus Bad Soden am Taunus',
+        imageAlt: 'Fachgerechte Lackreparatur in der Lackierkabine für Kunden aus Bad Soden am Taunus',
         kicker: 'Main-Taunus · PLZ 65812 · ca. 18 Min. über A66',
         heroHeading: 'Lackexperte & Beulendoktor für Bad Soden am Taunus',
         intro: 'Zwischen Quellenpark, Neuenhain und Altenhain steht Bad Soden am Taunus für gehobene Wohnqualität und gepflegte Fahrzeuge. Wenn ein Parkrempler, ein tiefer Kratzer oder eine unliebsame Delle das Erscheinungsbild stört, bringt Beulendoktor Damiko Ihren Wagen mit exakter Werkslack-Qualität und sanfter Dellentechnik wieder in Bestform.',
@@ -566,7 +566,7 @@ export const westTaunusPages = [
         serviceMode: 'Werkstatt & Hol-/Bringservice',
         title: 'Beulendoktor, Smart Repair & Lackexperte Hofheim | Damiko',
         description:
-            'Beulendoktor, Autolackierung & Smart Repair für Hofheim am Taunus (65719): Parkdellen ohne Lackieren, Teillackierung & Leasingrückläufer über A66!',
+            'Beulendoktor, Lackreparatur & Smart Repair für Hofheim am Taunus (65719): Parkdellen ohne Lackieren, Teillackierung & Leasingrückläufer über A66!',
         keywords:
             'Beulendoktor Hofheim, Lackexperte Hofheim am Taunus, Smart Repair Hofheim, Lackexperte Hofheim, Wallau, Marxheim, Diedenbergen, 65719 Hofheim',
         image: '/images/leasing.jpg',
@@ -678,7 +678,7 @@ export const westTaunusPages = [
         serviceMode: 'Werkstatt & Hol-/Bringservice',
         title: 'Smart Repair, Beulendoktor & Lackexperte Hattersheim | Damiko',
         description:
-            'Smart Repair, Beulendoktor & Autolackierung für Hattersheim am Main (65795): Kratzer entfernen, Teillackierung & Dellen ohne Lackieren. 22 Min. über A66!',
+            'Smart Repair, Beulendoktor & Lackreparatur für Hattersheim am Main (65795): Kratzer entfernen, Teillackierung & Dellen ohne Lackieren. 22 Min. über A66!',
         keywords:
             'Smart Repair Hattersheim, Beulendoktor Hattersheim am Main, Lackexperte Hattersheim, Eddersheim, Okriftel, 65795 Hattersheim',
         image: '/images/smart-repair-1.jpg',
@@ -902,10 +902,10 @@ export const westTaunusPages = [
         keywords:
             'Beulendoktor Main-Taunus-Kreis, Lackexperte Main-Taunus-Kreis, Smart Repair MTK, Lackexperte Main-Taunus, Leasingrückläufer MTK, Hagelschaden Main-Taunus-Kreis',
         image: '/gallery/arbeit-5-porsche-cayenne.jpg',
-        imageAlt: 'Autolackierung, Smart Repair und Dellentechnik für den gesamten Main-Taunus-Kreis',
+        imageAlt: 'Lackreparatur, Smart Repair und Dellentechnik für den gesamten Main-Taunus-Kreis',
         kicker: 'Region Main-Taunus-Kreis (MTK) · A66 & A5 Achse · seit 2014',
         heroHeading: 'Beulendoktor, Smart Repair & Lackexperte für den Main-Taunus-Kreis',
-        intro: 'Im gesamten Main-Taunus-Kreis – von Eschborn, Schwalbach, Sulzbach und Bad Soden über Kelkheim, Liederbach und Kriftel bis Hofheim, Hattersheim, Eppstein, Flörsheim und Hochheim – ist Beulendoktor Damiko seit 2014 Ihr verlässlicher Spezialist für lackschadenfreie Dellentechnik, präzise Autolackierungen und den 4-Schritte Leasingrückläufer-Service.',
+        intro: 'Im gesamten Main-Taunus-Kreis – von Eschborn, Schwalbach, Sulzbach und Bad Soden über Kelkheim, Liederbach und Kriftel bis Hofheim, Hattersheim, Eppstein, Flörsheim und Hochheim – ist Beulendoktor Damiko seit 2014 Ihr verlässlicher Spezialist für lackschadenfreie Dellentechnik, präzise Lackreparaturen und den 4-Schritte Leasingrückläufer-Service.',
         highlightBox:
             'Zentral für den gesamten MTK über A66 & A5 erreichbar: Bis zu 75 % Ersparnis beim lackschadenfreien Ausbeulen, Spot Repair ab ca. 150–250 € und bequemer Hol- und Bringservice.',
         highlightsHeading: 'Unsere Stärken für Privat- & Firmenkunden im Main-Taunus-Kreis',

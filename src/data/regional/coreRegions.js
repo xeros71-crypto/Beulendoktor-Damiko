@@ -18,7 +18,7 @@ export const coreRegionalPages = [
         description:
             'Ihr Lackexperte & Beulendoktor in Frankfurt am Main (60433): Teillackierung, Stoßstange & Kotflügel lackieren, Smart Repair & Ausbeulservice seit 2014!',
         keywords:
-            'Lackexperte Frankfurt, Autolackierung Frankfurt, Auto lackieren Frankfurt, Beulendoktor Frankfurt, Smart Repair Frankfurt, Dellentechnik Frankfurt, Leasingrückläufer Frankfurt',
+            'Lackexperte Frankfurt, Lackreparatur Frankfurt, Auto lackieren Frankfurt, Beulendoktor Frankfurt, Smart Repair Frankfurt, Dellentechnik Frankfurt, Leasingrückläufer Frankfurt',
         image: '/images/lackierung-kabine.jpg',
         imageAlt: 'Lackexperte Frankfurt – Fahrzeug in der modernen Lackierkabine bei Beulendoktor Damiko',
         kicker: 'Standort Frankfurt-Nord · PLZ 60433 · seit 2014',
@@ -34,7 +34,7 @@ export const coreRegionalPages = [
             'Hol- und Bringservice sowie mobiler Ausbeulservice in allen Frankfurter Stadtteilen',
             'Direkte Kooperation mit Kfz-Gutachter DK bei Unfall- und Hagelschäden',
         ],
-        localSectionHeading: 'Präzise Autolackierung & Dellentechnik für alle Frankfurter Stadtteile',
+        localSectionHeading: 'Präzise Lackreparatur & Dellentechnik für alle Frankfurter Stadtteile',
         localParagraphs: [
             'Gerade im dichten Frankfurter Stadtverkehr, in engen Parkhäusern in der Innenstadt, im Westend, Nordend, Bornheim oder rund um Eschersheim und Preungesheim entstehen schnell lästige Parkdellen, Türkantenschläge und Stoßstangen-Kratzer. Wer einen zuverlässigen Lackexperten in Frankfurt sucht, möchte ein unsichtbares Farbergebnis ohne Farbunterschied, ehrliche Preise ohne unnötigen Bauteil-Austausch und eine schnelle Abwicklung.',
             'Genau darauf ist Beulendoktor Damiko seit 2014 spezialisiert: Wir prüfen jeden Schaden persönlich und wählen das wirtschaftlichste Verfahren – von Spot Repair ab ca. 150–250 € über präzise Teillackierungen (oft ca. 400–600 €) bis zum lackschadenfreien Ausbeulen.',
@@ -101,7 +101,7 @@ export const coreRegionalPages = [
                 a: 'Unser Büro befindet sich im Hagebuttenweg 2, 60433 Frankfurt am Main (Frankfurter Berg / Frankfurt-Nord, direkt an A661 & B3). Termine vergeben wir flexibel nach vorheriger Absprache – auch mit Hol- und Bringservice.',
             },
             {
-                q: 'Was kostet eine Autolackierung in Frankfurt bei Damiko?',
+                q: 'Was kostet eine Lackreparatur in Frankfurt bei Damiko?',
                 a: 'Kleinere Kratzer lassen sich oft per Spot Repair ab ca. 150 € bis 250 € beheben. Eine fachgerechte Teillackierung einzelner Bauteile (z. B. Stoßstange, Kotflügel oder Tür) liegt häufig bei ca. 400 € bis 600 €. Senden Sie uns einfach Fotos per WhatsApp für eine genaue Einschätzung.',
             },
             {
@@ -144,14 +144,14 @@ export const coreRegionalPages = [
         serviceMode: 'Werkstatt, Mobil & Hol-/Bringservice',
         title: 'Lackexperte & Beulendoktor Bad Homburg | Damiko',
         description:
-            'Autolackierung, Smart Repair & Dellentechnik nahe Bad Homburg vor der Höhe (nur ca. 10 Min. über A661). Inkl. Hol- und Bringservice!',
+            'Lackreparatur, Smart Repair & Dellentechnik nahe Bad Homburg vor der Höhe (nur ca. 10 Min. über A661). Inkl. Hol- und Bringservice!',
         keywords:
             'Lackexperte Bad Homburg, Beulendoktor Bad Homburg, Smart Repair Bad Homburg, Leasingrückläufer Bad Homburg',
         image: '/images/lackierung-1.jpg',
-        imageAlt: 'Präzise Autolackierung und Dellentechnik für Fahrzeuge aus Bad Homburg vor der Höhe',
+        imageAlt: 'Präzise Lackreparatur und Dellentechnik für Fahrzeuge aus Bad Homburg vor der Höhe',
         kicker: 'Hochtaunus · PLZ 61348 · ca. 10 Min. über A661',
         heroHeading: 'Lackexperte & Dellentechnik für Bad Homburg',
-        intro: 'Nur rund 10 Fahrminuten von Bad Homburg vor der Höhe entfernt bietet Beulendoktor Damiko präzise Autolackierungen, lackschadenfreies Ausbeulen und professionelle Leasingrückläufer-Vorbereitung – auf Wunsch bequem mit Hol- und Bringservice.',
+        intro: 'Nur rund 10 Fahrminuten von Bad Homburg vor der Höhe entfernt bietet Beulendoktor Damiko präzise Lackreparaturen, lackschadenfreies Ausbeulen und professionelle Leasingrückläufer-Vorbereitung – auf Wunsch bequem mit Hol- und Bringservice.',
         highlightBox:
             'Direkte Nachbarschaft zu Bad Homburg: Nur ca. 10 Minuten über die A661 – spezialisiert auf hochwertige Metallic-, Perlmutt- und Sonderlacke sowie schonendes PDR-Ausbeulen.',
         highlightsHeading: 'Unsere Schwerpunkte für Bad Homburg vor der Höhe',
@@ -260,7 +260,7 @@ export const coreRegionalPages = [
         imageAlt: 'Lackexperte und Smart Repair Service für Fahrzeuge aus Oberursel im Taunus',
         kicker: 'Vordertaunus · PLZ 61440 · ca. 10 Min. über A661',
         heroHeading: 'Lackexperte & Smart Repair für Oberursel (Taunus)',
-        intro: 'Für Fahrzeugbesitzer aus Oberursel und dem Vordertaunus sind wir in nur rund 10 Fahrminuten erreichbar – Ihr direkter Ansprechpartner für exakte Autolackierungen, Smart Repair, Hagelschäden und mobilen Ausbeulservice.',
+        intro: 'Für Fahrzeugbesitzer aus Oberursel und dem Vordertaunus sind wir in nur rund 10 Fahrminuten erreichbar – Ihr direkter Ansprechpartner für exakte Lackreparaturen, Smart Repair, Hagelschäden und mobilen Ausbeulservice.',
         highlightBox:
             'Nur ca. 10 Minuten von Oberursel über die A661: Ehrliche Handwerksqualität statt hoher Vertragswerkstatt-Stundensätze – inklusive WhatsApp Foto-Check.',
         highlightsHeading: 'Unsere Schwerpunkte für Oberursel (Taunus)',
@@ -362,14 +362,14 @@ export const coreRegionalPages = [
         serviceMode: 'Werkstatt & Büro-Abholservice',
         title: 'Lackexperte & Smart Repair Eschborn | Damiko',
         description:
-            'Autolackierung, Smart Repair & Leasingrückläufer-Service für Privat- & Firmenwagen in Eschborn. Schnell, fair & mit Hol-/Bringservice!',
+            'Lackreparatur, Smart Repair & Leasingrückläufer-Service für Privat- & Firmenwagen in Eschborn. Schnell, fair & mit Hol-/Bringservice!',
         keywords:
             'Lackexperte Eschborn, Smart Repair Eschborn, Leasingrückläufer Eschborn, Beulendoktor Eschborn',
         image: '/images/leasing.jpg',
         imageAlt: 'Leasingrückläufer-Service und Smart Repair für Firmen- und Privatwagen in Eschborn',
         kicker: 'Business-Standort · PLZ 65760 · ca. 15 Min. über A66',
         heroHeading: 'Lackexperte & Leasing-Service für Eschborn',
-        intro: 'Für Berufspendler, Firmenflotten und Privatfahrer in Eschborn und Niederhöchstadt bieten wir professionelle Autolackierungen, Smart Repair, lackschadenfreies Ausbeulen und den kompletten 4-Schritte Leasingrückläufer-Service.',
+        intro: 'Für Berufspendler, Firmenflotten und Privatfahrer in Eschborn und Niederhöchstadt bieten wir professionelle Lackreparaturen, Smart Repair, lackschadenfreies Ausbeulen und den kompletten 4-Schritte Leasingrückläufer-Service.',
         highlightBox:
             'Maßgeschneidert für Eschborn-Süd & Dienstwagen: Wir holen Ihr Fahrzeug nach Absprache direkt am Bürostandort ab und liefern es fertig lackiert oder leasingbereit wieder an.',
         highlightsHeading: 'Unsere Schwerpunkte für Eschborn & Firmenwagen',
@@ -382,7 +382,7 @@ export const coreRegionalPages = [
         localSectionHeading: 'Dienstwagen-, Tiefgaragen- & Leasing-Service für Eschborn und Niederhöchstadt',
         localParagraphs: [
             'Gerade im Gewerbe- und Pendlerstandort Eschborn stehen viele Dienst- und Leasingfahrzeuge unter engem Zeitdruck. Kratzer an der Stoßstange oder Parkdellen aus der Tiefgarage werden bei der Rückgabe schnell teuer abgerechnet.',
-            'Mit unserem kombinierten Service aus Autolackierung, Smart Repair, Ausbeulservice und Innen-/Außenaufbereitung sparen Kunden aus Eschborn wertvolle Zeit und vermeiden unnötige Nachzahlungen.',
+            'Mit unserem kombinierten Service aus Lackreparatur, Smart Repair, Ausbeulservice und Innen-/Außenaufbereitung sparen Kunden aus Eschborn wertvolle Zeit und vermeiden unnötige Nachzahlungen.',
             'Über die A66 und Rosa-Luxemburg-Straße sind wir in rund 15 Minuten erreichbar – oder wir übernehmen nach Terminvereinbarung die Abholung direkt vor Ihrem Bürogebäude in Eschborn-Süd.',
         ],
         localCasesHeading: 'Wofür Kunden aus Eschborn uns am häufigsten beauftragen',
@@ -471,26 +471,26 @@ export const coreRegionalPages = [
         serviceMode: 'Mobiler Ausbeulservice & Werkstatt',
         title: 'Lackexperte & Beulendoktor Bad Vilbel | Damiko',
         description:
-            'Ihr Lackexperte & Beulendoktor direkt bei Bad Vilbel (5 Min. über B3): Autolackierung, Ausbeulservice, Smart Repair & Leasingrückläufer.',
+            'Ihr Lackexperte & Beulendoktor direkt bei Bad Vilbel (5 Min. über B3): Lackreparatur, Ausbeulservice, Smart Repair & Leasingrückläufer.',
         keywords:
-            'Beulendoktor Bad Vilbel, Lackexperte Bad Vilbel, Autolackierung Bad Vilbel, Smart Repair Bad Vilbel, Hagelschaden Bad Vilbel',
+            'Beulendoktor Bad Vilbel, Lackexperte Bad Vilbel, Lackreparatur Bad Vilbel, Smart Repair Bad Vilbel, Hagelschaden Bad Vilbel',
         image: '/images/aufbereitung-2.jpg',
         imageAlt: 'Glänzend aufbereitetes Fahrzeug nach Lackierung und Ausbeulen direkt bei Bad Vilbel',
         kicker: 'Direkte Nachbarschaft · PLZ 61118 · nur ca. 5 Min.',
         heroHeading: 'Lackexperte & Beulendoktor direkt bei Bad Vilbel',
-        intro: 'In direkter Nachbarschaft zu Bad Vilbel – nur rund 5 Fahrminuten über die B3 entfernt – betreut Beulendoktor Damiko seit 2014 zufriedene Kunden mit präzisen Autolackierungen, Dellentechnik und Leasing-Aufbereitung.',
+        intro: 'In direkter Nachbarschaft zu Bad Vilbel – nur rund 5 Fahrminuten über die B3 entfernt – betreut Beulendoktor Damiko seit 2014 zufriedene Kunden mit präzisen Lackreparaturen, Dellentechnik und Leasing-Aufbereitung.',
         highlightBox:
             'Unser nächster Nachbarort: Nur ca. 5 Minuten zwischen Bad Vilbel und unserem Standort am Frankfurter Berg – inklusive mobilem Ausbeulservice direkt vor Ort.',
         highlightsHeading: 'Unsere Schwerpunkte direkt für Bad Vilbel',
         highlights: [
             'Nur ca. 5 Minuten Entfernung zwischen Bad Vilbel und Frankfurt-Nord (60433)',
-            'Autolackierungen, Teillackierungen & Spot Repair in exakter Farbtonqualität',
+            'Lackreparaturen, Teillackierungen & Spot Repair in exakter Farbtonqualität',
             'Lackschadenfreies Ausbeulen (PDR) mit Werterhalt-Garantie',
             'Mobiler Ausbeulservice sowie Hol- und Bringservice direkt in Bad Vilbel',
         ],
         localSectionHeading: 'Ihr kurzer Weg zu perfektem Lack & Dellentechnik in Bad Vilbel',
         localParagraphs: [
-            'Durch die unmittelbare Nähe zu Bad Vilbel, Heilsberg, Dortelweil, Massenheim und Gronau sind wir für viele Autofahrer seit über zehn Jahren die erste Adresse für Autolackierungen, Kratzerbeseitigung und lackschadenfreies Ausbeulen.',
+            'Durch die unmittelbare Nähe zu Bad Vilbel, Heilsberg, Dortelweil, Massenheim und Gronau sind wir für viele Autofahrer seit über zehn Jahren die erste Adresse für Lackreparaturen, Kratzerbeseitigung und lackschadenfreies Ausbeulen.',
             'Ob kleine Parkdelle ohne Lackieren aus der Innenstadt rund um den Niddaplatz, Kratzer an der Stoßstange oder Hagelschaden nach einem Sommerunwetter: Bei uns bekommen Sie persönliche Beratung und ehrliche Preise direkt vom Fachmann.',
             'Besonders komfortabel für Bad Vilbeler Kunden: Reine Dellen drücken wir nach Foto-Prüfung häufig mobil direkt vor Ort aus – und bei Lackierungen holen und bringen wir Ihr Fahrzeug auf Wunsch unkompliziert zurück.',
         ],
@@ -544,7 +544,7 @@ export const coreRegionalPages = [
                 a: 'Ja, Bad Vilbel liegt direkt in unserem Kerngebiet (nur ca. 5 Minuten von unserem Standort entfernt). Nach kurzer Foto-Prüfung stimmen wir gemeinsam ab, ob eine Vor-Ort-Reparatur oder ein Werkstatttermin optimal ist.',
             },
             {
-                q: 'Übernehmen Sie auch Autolackierungen für Kunden aus Bad Vilbel?',
+                q: 'Übernehmen Sie auch Lackreparaturen für Kunden aus Bad Vilbel?',
                 a: 'Selbstverständlich! Von Spot Repair bis zur vollflächigen Teillackierung von Stoßstange, Kotflügel oder Tür lackieren wir alle Fahrzeugmarken in exakter Werkslack-Qualität.',
             },
             {
@@ -578,14 +578,14 @@ export const coreRegionalPages = [
         serviceMode: 'Werkstatt & Hol-/Bringservice',
         title: 'Lackexperte, Beulendoktor & Smart Repair Offenbach | Damiko',
         description:
-            'Autolackierung, Dellen entfernen & Smart Repair für Offenbach am Main. Exakte Farbanpassung, fair kalkuliert & sauber ausgeführt – Beulendoktor Damiko.',
+            'Lackreparatur, Dellen entfernen & Smart Repair für Offenbach am Main. Exakte Farbanpassung, fair kalkuliert & sauber ausgeführt – Beulendoktor Damiko.',
         keywords:
             'Beulendoktor Offenbach, Lackexperte Offenbach, Smart Repair Offenbach, Dellen entfernen Offenbach',
         image: '/gallery/arbeit-6-audi-blau.jpg',
-        imageAlt: 'Ergebnis einer Autolackierung und Dellenentfernung für Kunden aus Offenbach am Main',
+        imageAlt: 'Ergebnis einer Lackreparatur und Dellenentfernung für Kunden aus Offenbach am Main',
         kicker: 'Main-Ufer · PLZ 63065 · ca. 15 Min. über A661',
         heroHeading: 'Lackexperte, Beulendoktor & Smart Repair für Offenbach',
-        intro: 'Für Fahrzeugbesitzer in Offenbach am Main und dem Kreis Offenbach bieten wir das volle Programm aus Autolackierung, Smart Repair, lackschadenfreier Dellentechnik und Hagelschaden-Instandsetzung – direkt über die A661 schnell erreichbar.',
+        intro: 'Für Fahrzeugbesitzer in Offenbach am Main und dem Kreis Offenbach bieten wir das volle Programm aus Lackreparatur, Smart Repair, lackschadenfreier Dellentechnik und Hagelschaden-Instandsetzung – direkt über die A661 schnell erreichbar.',
         highlightBox:
             'Direkte A661-Verbindung aus Offenbach: In ca. 15 Minuten am Standort – inklusive ehrlicher WhatsApp Foto-Bewertung vorab und fairen Festpreis-Rahmen.',
         highlightsHeading: 'Unsere Schwerpunkte für Offenbach am Main',
@@ -689,13 +689,13 @@ export const coreRegionalPages = [
         serviceMode: 'Werkstatt, Mobil & Hol-/Bringservice',
         title: 'Smart Repair & Lackexperte Rhein-Main-Gebiet | Damiko',
         description:
-            'Professionelles Smart Repair, Autolackierung & mobiler Ausbeulservice im gesamten Rhein-Main-Gebiet. Schnell, wirtschaftlich & werterhaltend seit 2014.',
+            'Professionelles Smart Repair, Lackreparatur & mobiler Ausbeulservice im gesamten Rhein-Main-Gebiet. Schnell, wirtschaftlich & werterhaltend seit 2014.',
         keywords:
-            'Smart Repair Rhein-Main, Lackexperte Rhein-Main, Autolackierung Rhein-Main, Beulendoktor Rhein-Main, Leasingrückläufer Rhein-Main',
+            'Smart Repair Rhein-Main, Lackexperte Rhein-Main, Lackreparatur Rhein-Main, Beulendoktor Rhein-Main, Leasingrückläufer Rhein-Main',
         image: '/images/smart-repair-2.jpg',
-        imageAlt: 'Smart Repair, Autolackierung und Ausbeulservice im gesamten Rhein-Main-Gebiet',
+        imageAlt: 'Smart Repair, Lackreparatur und Ausbeulservice im gesamten Rhein-Main-Gebiet',
         kicker: 'Gesamte Metropolregion · 30 km Umkreis Frankfurt · seit 2014',
-        heroHeading: 'Smart Repair & Autolackierung im Rhein-Main-Gebiet',
+        heroHeading: 'Smart Repair & Lackreparatur im Rhein-Main-Gebiet',
         intro: 'Im gesamten Rhein-Main-Gebiet – von Hochtaunus bis Main-Taunus, Offenbach und Main-Kinzig – vertrauen Privatfahrer, Gewerbekunden und Leasingnehmer seit 2014 auf die präzise Arbeit von Beulendoktor Damiko. Ob Kratzer, Parkdelle, Hagel- oder Unfallschaden: Wir finden die wirtschaftlichste Reparaturlösung.',
         highlightBox:
             'Zentral im Herzen von Rhein-Main (60433 Frankfurt, direkt an A661 & B3): Alle Spezialverfahren unter einem Dach – von Spot Repair über PDR-Dellentechnik bis zur Kabinenlackierung.',
@@ -708,7 +708,7 @@ export const coreRegionalPages = [
         ],
         localSectionHeading: 'Eine ehrliche Fachadresse für Frankfurt, Taunus & Main-Kinzig',
         localParagraphs: [
-            'Wer im Rhein-Main-Gebiet eine ehrliche Alternative zu überteuerten Vertragswerkstatt-Rechnungen sucht, findet bei Beulendoktor Damiko alle Spezialverfahren unter einem Dach: Autolackierung, Smart Repair, lackschadenfreie Dellentechnik und Fahrzeugaufbereitung.',
+            'Wer im Rhein-Main-Gebiet eine ehrliche Alternative zu überteuerten Vertragswerkstatt-Rechnungen sucht, findet bei Beulendoktor Damiko alle Spezialverfahren unter einem Dach: Lackreparatur, Smart Repair, lackschadenfreie Dellentechnik und Fahrzeugaufbereitung.',
             'Durch unseren strategisch günstigen Standort in Frankfurt-Nord direkt am Autobahnknoten von A661, A5, A66 und B3 sind wir aus über 25 Städten im 30-Kilometer-Umkreis in nur 5 bis 25 Minuten erreichbar – ohne zeitraubenden Innenstadtverkehr.',
             'So zahlen Sie immer nur die tatsächlich sinnvolle Reparatur – schnell, ressourcenschonend und auf konstant hohem Qualitätsniveau.',
         ],

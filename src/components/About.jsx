@@ -16,7 +16,7 @@ const About = () => {
                             />
                             <img
                                 src="/images/smart-repair-1.jpg"
-                                alt="Präzise Autolackierung und Smart Repair bei Beulendoktor Damiko"
+                                alt="Präzise Lackreparatur und Smart Repair bei Beulendoktor Damiko"
                                 className={styles.image}
                                 width={640}
                                 height={426}
@@ -36,7 +36,7 @@ const About = () => {
                     </h2>
                     <p className={styles.text}>
                         Seit <strong>{BUSINESS_INFO.foundedYear}</strong> steht <strong>{BUSINESS_INFO.name}</strong> in{' '}
-                        <strong>Frankfurt am Main (60433)</strong> für präzises Handwerk rund um Autolackierungen,
+                        <strong>Frankfurt am Main (60433)</strong> für präzises Handwerk rund um Lackreparaturen,
                         Teillackierungen, Smart Repair und lackschadenfreie Dellentechnik – im gesamten Raum Frankfurt und im Rhein-Main-Gebiet.
                     </p>
                     <p className={styles.text}>

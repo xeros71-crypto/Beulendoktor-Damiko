@@ -9,7 +9,7 @@ const LOCAL_ASSET_REGEX = /^\/(?:gallery|images)\/[A-Za-z0-9._-]+\.(?:jpg|jpeg|p
 const MAX_DATA_URL_LENGTH = 650000;
 const ALLOWED_SECTIONS = new Set(['referenzen', 'werkstatt']);
 const ALLOWED_CATEGORIES = new Set([
-    'Autolackierung',
+    'Lackreparatur',
     'Lackierung & Smart Repair',
     'Ausbeulservice',
     'Ausbeulservice & Lack',
@@ -99,7 +99,12 @@ async function ensureSeeded(db) {
     const col = db.collection(COLLECTION_NAME);
     const snap = await col.get();
     if (!snap.empty) {
-        return sortItems(snap.docs.map((doc) => ({ id: doc.id, ...doc.data() })));
+        // Ältere Einträge unter der neuen Kategoriebezeichnung ausliefern
+        return sortItems(snap.docs.map((doc) => {
+            const data = doc.data();
+            const category = data.category === 'Autolackierung' ? 'Lackreparatur' : data.category;
+            return { id: doc.id, ...data, category };
+        }));
     }
 
     const now = Date.now();
@@ -169,8 +174,8 @@ export default async function handler(req, res) {
 
         if (req.method === 'POST') {
             const title = cleanText(readOwn(body, 'title'), 140);
-            const rawCategory = cleanText(readOwn(body, 'category') || 'Autolackierung', 60);
-            const category = ALLOWED_CATEGORIES.has(rawCategory) ? rawCategory : 'Autolackierung';
+            const rawCategory = cleanText(readOwn(body, 'category') || 'Lackreparatur', 60);
+            const category = ALLOWED_CATEGORIES.has(rawCategory) ? rawCategory : 'Lackreparatur';
             const alt = cleanText(readOwn(body, 'alt') || title, 240);
             const src = cleanText(readOwn(body, 'src'), MAX_DATA_URL_LENGTH);
             const rawSection = cleanText(readOwn(body, 'section') || 'referenzen', 20);
@@ -220,7 +225,7 @@ export default async function handler(req, res) {
             }
             if (readOwn(body, 'category') !== undefined) {
                 const rawCategory = cleanText(readOwn(body, 'category'), 60);
-                updates.category = ALLOWED_CATEGORIES.has(rawCategory) ? rawCategory : 'Autolackierung';
+                updates.category = ALLOWED_CATEGORIES.has(rawCategory) ? rawCategory : 'Lackreparatur';
             }
             if (readOwn(body, 'alt') !== undefined) {
                 updates.alt = cleanText(readOwn(body, 'alt'), 240);

@@ -9,7 +9,7 @@ export const BUSINESS_INFO = {
     legalName: 'Damiko Dellentechnik',
     ownerName: 'Jovan Kontic',
     email: 'damiko@web.de',
-    tagline: 'Lackexperte · Autolackierung · Smart Repair · Dellentechnik · Leasingrückläufer',
+    tagline: 'Lackexperte · Lackreparatur · Smart Repair · Dellentechnik · Leasingrückläufer',
     foundedYear: 2014,
     street: 'Hagebuttenweg 2',
     postalCode: '60433',
@@ -31,9 +31,9 @@ export const BUSINESS_INFO = {
 export const HOME_SEO = {
     title: 'Lackexperte Frankfurt | Lackierung & Beulendoktor Damiko',
     description:
-        'Ihr Lackexperte in Frankfurt am Main (60433) seit 2014: Autolackierung, Teillackierung, Smart Repair & Beulendoktor. Exakte Farbanpassung & Hol-/Bringservice!',
+        'Ihr Lackexperte in Frankfurt am Main (60433) seit 2014: Lackreparatur, Teillackierung, Smart Repair & Beulendoktor. Exakte Farbanpassung & Hol-/Bringservice!',
     keywords:
-        'Lackexperte Frankfurt, Autolackierung Frankfurt, Auto lackieren Frankfurt, Teillackierung Frankfurt, Smart Repair Frankfurt, Beulendoktor Frankfurt, Mobiler Ausbeulservice, Hagelschaden Frankfurt, Leasingrückläufer Frankfurt, Damiko',
+        'Lackexperte Frankfurt, Lackreparatur Frankfurt, Auto lackieren Frankfurt, Teillackierung Frankfurt, Smart Repair Frankfurt, Beulendoktor Frankfurt, Mobiler Ausbeulservice, Hagelschaden Frankfurt, Leasingrückläufer Frankfurt, Damiko',
     image: DEFAULT_OG_IMAGE,
     imageAlt: DEFAULT_OG_IMAGE_ALT,
 };
@@ -41,9 +41,9 @@ export const HOME_SEO = {
 export const GALERIE_SEO = {
     title: 'Galerie & Referenzen – Lackexperte Frankfurt | Damiko',
     description:
-        'Vorher-Nachher-Referenzen von Beulendoktor Damiko in Frankfurt: Autolackierung, Teillackierung, Smart Repair & lackschadenfreie Dellenentfernung.',
+        'Vorher-Nachher-Referenzen von Beulendoktor Damiko in Frankfurt: Lackreparatur, Teillackierung, Smart Repair & lackschadenfreie Dellenentfernung.',
     image: '/gallery/arbeit-2-porsche-911.jpg',
-    imageAlt: 'Vorher-Nachher-Referenzen für Autolackierung und Dellentechnik in Frankfurt',
+    imageAlt: 'Vorher-Nachher-Referenzen für Lackreparatur und Dellentechnik in Frankfurt',
 };
 
 export const IMPRESSUM_SEO = {
@@ -75,7 +75,7 @@ export const HOME_FAQS = [
     },
     {
         q: 'Welche Leistungen bietet Beulendoktor Damiko in Frankfurt an?',
-        a: 'Wir bieten Autolackierungen (Teil-, Unfall- & Spotlackierungen), mobilen Kfz-Ausbeulservice ohne Lackieren (PDR), Smart Repair, Hagelschaden-Beseitigung, Leasingrückläufer-Service inkl. Hol- & Bringservice sowie professionelle Fahrzeugaufbereitung.',
+        a: 'Wir bieten Lackreparaturen (Teil-, Unfall- & Spotlackierungen), mobilen Kfz-Ausbeulservice ohne Lackieren (PDR), Smart Repair, Hagelschaden-Beseitigung, Leasingrückläufer-Service inkl. Hol- & Bringservice sowie professionelle Fahrzeugaufbereitung.',
     },
     {
         q: 'Wie hoch ist die Ersparnis beim lackschadenfreien Ausbeulen?',
@@ -154,9 +154,9 @@ export const CORE_OFFERS = [
         '@type': 'Offer',
         itemOffered: {
             '@type': 'Service',
-            name: 'Autolackierung & Teillackierung in Frankfurt',
+            name: 'Lackreparatur & Teillackierung in Frankfurt',
             url: `${SITE_URL}/lackierungen`,
-            serviceType: 'Autolackierung',
+            serviceType: 'Lackreparatur',
         },
     },
     {
@@ -267,7 +267,7 @@ export function buildOrganizationNode({ url, image, description, areaServed, inc
             availableLanguage: ['de'],
         },
         knowsAbout: [
-            'Autolackierung',
+            'Lackreparatur',
             'Lackexperte Frankfurt',
             'Lackexperte Frankfurt',
             'Teillackierung',
@@ -286,7 +286,7 @@ export function buildOrganizationNode({ url, image, description, areaServed, inc
             ? {
                 hasOfferCatalog: {
                     '@type': 'OfferCatalog',
-                    name: 'Autolackierung, Smart Repair & Dellentechnik in Frankfurt',
+                    name: 'Lackreparatur, Smart Repair & Dellentechnik in Frankfurt',
                     itemListElement: CORE_OFFERS,
                 },
             }
@@ -384,7 +384,7 @@ export function buildRegionalPageSchema(page) {
             '@type': 'Service',
             '@id': `${pageUrl}#regional-service`,
             name: page.heroHeading,
-            serviceType: 'Autolackierung & Dellentechnik',
+            serviceType: 'Lackreparatur & Dellentechnik',
             description: page.description,
             url: pageUrl,
             image: `${SITE_URL}${page.image}`,

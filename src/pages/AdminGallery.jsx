@@ -8,7 +8,7 @@ const MAX_UPLOAD_BYTES = 15 * 1024 * 1024;
 const CSRF_HEADERS = { 'X-Requested-With': 'fetch' };
 
 const CATEGORIES = [
-    'Autolackierung',
+    'Lackreparatur',
     'Lackierung & Smart Repair',
     'Ausbeulservice',
     'Ausbeulservice & Lack',
@@ -20,7 +20,7 @@ const CATEGORIES = [
 
 const EMPTY_FORM = {
     title: '',
-    category: 'Autolackierung',
+    category: 'Lackreparatur',
     alt: '',
     src: '',
     section: 'referenzen',
@@ -294,7 +294,7 @@ const AdminGallery = () => {
         setEditingId(item.id);
         setForm({
             title: item.title || '',
-            category: item.category || 'Autolackierung',
+            category: item.category || 'Lackreparatur',
             alt: item.alt || '',
             src: item.src || '',
             section: item.section || 'referenzen',

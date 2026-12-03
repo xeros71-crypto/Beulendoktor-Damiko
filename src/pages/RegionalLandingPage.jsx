@@ -40,7 +40,7 @@ const RegionalLandingPage = ({ page }) => {
         page.serviceMode && { label: 'Service-Optionen', value: page.serviceMode },
     ].filter(Boolean);
 
-    const imageAlt = page.imageAlt || `Beulendoktor Damiko – Autolackierung & Dellentechnik für ${page.city}`;
+    const imageAlt = page.imageAlt || `Beulendoktor Damiko – Lackreparatur & Dellentechnik für ${page.city}`;
 
     return (
         <>

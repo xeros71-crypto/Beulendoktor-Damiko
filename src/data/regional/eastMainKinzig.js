@@ -34,7 +34,7 @@ export const eastMainKinzigPages = [
             'Lackschadenfreies Ausbeulen (PDR) bei Park- und Türkantendellen',
             'Hol- und Bringservice sowie Leasingrückläufer-Vorbereitung nach Terminabsprache',
         ],
-        localSectionHeading: 'Ehrliche Autolackierung & Smart Repair zwischen Bischofsheim und Dörnigheim',
+        localSectionHeading: 'Ehrliche Lackreparatur & Smart Repair zwischen Bischofsheim und Dörnigheim',
         localParagraphs: [
             'Wer in Maintal lebt oder arbeitet, nutzt sein Auto täglich entlang der B8, B521 und A66 – im Berufsverkehr Richtung Frankfurt, auf Supermarkt-Parkplätzen in Dörnigheim oder in den gewachsenen Wohnstraßen von Hochstadt und Wachenbuchen. Parkschrammen am Stoßfänger, gestreifte Radläufe oder unangenehme Parkdellen gehören dort leider zum Alltag.',
             'Bei Beulendoktor Damiko erhalten Maintaler Autofahrer seit 2014 eine transparente Alternative zu hohen Markenwerkstatt-Tarifen. Anhand Ihrer Fotos schätzen wir ehrlich ein, ob ein punktuelles Spot Repair genügt, eine präzise Teillackierung in der Lackierkabine notwendig ist oder ob wir eine Delle komplett ohne Lackieren herausarbeiten können.',
@@ -457,7 +457,7 @@ export const eastMainKinzigPages = [
         serviceMode: 'Werkstatt, Mobil & Hol-/Bringservice',
         title: 'Beulendoktor, Smart Repair & Lackexperte Schöneck | Damiko',
         description:
-            'Beulendoktor, Smart Repair & Autolackierung für Schöneck (Kilianstädten, Büdesheim, Oberdorfelden): Dellen ohne Lackieren, Hagelschaden & Teillackierung!',
+            'Beulendoktor, Smart Repair & Lackreparatur für Schöneck (Kilianstädten, Büdesheim, Oberdorfelden): Dellen ohne Lackieren, Hagelschaden & Teillackierung!',
         keywords:
             'Beulendoktor Schöneck, Lackexperte Schöneck, Smart Repair Schöneck, Kilianstädten, Büdesheim, Oberdorfelden, Hagelschaden Schöneck, 61137 Schöneck',
         image: '/images/aufbereitung-2.jpg',
@@ -569,7 +569,7 @@ export const eastMainKinzigPages = [
         keywords:
             'Lackexperte Nidderau, Beulendoktor Nidderau, Smart Repair Nidderau, Heldenbergen, Windecken, Hagelschaden Nidderau, 61130 Nidderau',
         image: '/images/lackierung-kabine.jpg',
-        imageAlt: 'Präzise Autolackierung in der Lackierkabine für Fahrzeuge aus Nidderau',
+        imageAlt: 'Präzise Lackreparatur in der Lackierkabine für Fahrzeuge aus Nidderau',
         kicker: 'Main-Kinzig-Kreis · PLZ 61130 · ca. 18 Min. über B521',
         heroHeading: 'Lackexperte & Beulendoktor für Nidderau',
         intro: 'Von Heldenbergen und Windecken bis Erbstadt, Eichen und Ostheim führt die B521 aus Nidderau ohne Umwege direkt in Richtung unseres Standorts in Frankfurt-Nord. In rund 18 Minuten erreichen Sie Beulendoktor Damiko für fachgerechte Teil- und Unfalllackierungen, versicherungsanerkannte Hagelschaden-Reparaturen und wirtschaftliches Smart Repair.',
@@ -583,7 +583,7 @@ export const eastMainKinzigPages = [
             '4-Schritte Leasingrückläufer-Service sowie Hochglanz-Fahrzeugaufbereitung',
             'Ehrliche Vorab-Kalkulation per WhatsApp-Foto und optionaler Hol- und Bringservice',
         ],
-        localSectionHeading: 'Autolackierung, Steinschlag- & Hagelservice für Windecken, Heldenbergen und alle Ortsteile',
+        localSectionHeading: 'Lackreparatur, Steinschlag- & Hagelservice für Windecken, Heldenbergen und alle Ortsteile',
         localParagraphs: [
             'Ob beim Einkaufen rund um die Neue Mitte in Heldenbergen, in den engen Altstadtgassen von Windecken oder auf der täglichen Pendelstrecke über die B45 und B521 ins Rhein-Main-Gebiet: Steinschläge an der Front, Parkrempler an der Stoßstange und Türkantendellen lassen sich im Alltag kaum vermeiden.',
             'Bei Beulendoktor Damiko profitieren Kunden aus Nidderau von einer unabhängigen, ehrlichen Beratung: Wir tauschen keine teuren Karosserieteile aus, wenn sich der Schaden durch lackschadenfreies Ausbeulen, gezieltes Spot Repair oder eine saubere Teillackierung technisch wie optisch makellos und deutlich günstiger beheben lässt.',

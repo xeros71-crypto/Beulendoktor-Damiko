@@ -5,7 +5,7 @@ import styles from './Hero.module.css';
 const usps = [
     {
         title: 'Professionell',
-        desc: 'Über 10 Jahre Erfahrung in Autolackierung & Dellentechnik',
+        desc: 'Über 10 Jahre Erfahrung in Lackreparatur & Dellentechnik',
         icon: (
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
@@ -83,7 +83,7 @@ const Hero = () => {
                     </h1>
 
                     <p className={styles.description}>
-                        Professionelle Autolackierung, Teillackierung, Smart Repair, mobiler Ausbeulservice &amp; Leasingrückläufer-Service
+                        Professionelle Lackreparatur, Teillackierung, Smart Repair, mobiler Ausbeulservice &amp; Leasingrückläufer-Service
                         in Frankfurt am Main. Exakte Farbanpassung in der modernen Lackierkabine – auch bequem mit Hol- &amp; Bringservice.
                     </p>
 

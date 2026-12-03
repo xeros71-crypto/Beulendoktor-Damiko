@@ -1,4 +1,4 @@
-# Beulendoktor Damiko – Autolackierung, Smart Repair & Dellentechnik
+# Beulendoktor Damiko – Lackreparatur, Smart Repair & Dellentechnik
 
 Moderne Webpräsenz für **Beulendoktor Damiko (Damiko Dellentechnik)** in Frankfurt am Main auf Basis des einheitlichen Projekt-Stacks (**React 19 + Vite 8 + React Router 7 + CSS Modules + Vercel Serverless Functions + Resend + Firebase Firestore**).
 

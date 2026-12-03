@@ -20,10 +20,10 @@ export const southOffenbachPages = [
         keywords:
             'Lackexperte Neu-Isenburg, Beulendoktor Neu-Isenburg, Smart Repair Neu-Isenburg, Leasingrückläufer Neu-Isenburg, Gravenbruch, Zeppelinheim, 63263 Neu-Isenburg',
         image: '/images/leasing.jpg',
-        imageAlt: 'Leasingrückläufer-Aufbereitung und Autolackierung für Fahrzeuge aus Neu-Isenburg',
+        imageAlt: 'Leasingrückläufer-Aufbereitung und Lackreparatur für Fahrzeuge aus Neu-Isenburg',
         kicker: 'Kreis Offenbach · PLZ 63263 · ca. 18 Min. über A661',
         heroHeading: 'Lackexperte & Leasing-Service für Neu-Isenburg',
-        intro: 'Zwischen dem großen Business-Standort Neu-Isenburg-Süd, Gravenbruch, Zeppelinheim und der Kernstadt sind tausende Dienst-, Leasing- und Privatfahrzeuge täglich im Einsatz. Über die A661 sind Sie in ca. 18 Minuten bei Beulendoktor Damiko – oder nutzen unseren bequemen Hol- und Bringservice für Autolackierungen, Smart Repair und die komplette Leasingrückgabe-Vorbereitung.',
+        intro: 'Zwischen dem großen Business-Standort Neu-Isenburg-Süd, Gravenbruch, Zeppelinheim und der Kernstadt sind tausende Dienst-, Leasing- und Privatfahrzeuge täglich im Einsatz. Über die A661 sind Sie in ca. 18 Minuten bei Beulendoktor Damiko – oder nutzen unseren bequemen Hol- und Bringservice für Lackreparaturen, Smart Repair und die komplette Leasingrückgabe-Vorbereitung.',
         highlightBox:
             'Ideal für Firmenwagen & Privatfahrer in Neu-Isenburg: 4-Schritte Leasingrückläufer-Service, präzise Teillackierungen und lackschadenfreies Ausbeulen inkl. Abholoption.',
         highlightsHeading: 'Ihre Vorteile als Kunde aus Neu-Isenburg',
@@ -126,7 +126,7 @@ export const southOffenbachPages = [
         serviceMode: 'Werkstatt & Hol-/Bringservice',
         title: 'Beulendoktor, Smart Repair & Lackexperte Dreieich | Damiko',
         description:
-            'Beulendoktor, Autolackierung & Smart Repair für Dreieich (Sprendlingen, Buchschlag, Dreieichenhain): Dellen ohne Lackieren, Teillackierung & Leasing-Service!',
+            'Beulendoktor, Lackreparatur & Smart Repair für Dreieich (Sprendlingen, Buchschlag, Dreieichenhain): Dellen ohne Lackieren, Teillackierung & Leasing-Service!',
         keywords:
             'Beulendoktor Dreieich, Lackexperte Dreieich, Smart Repair Dreieich, Sprendlingen, Dreieichenhain, Buchschlag, Götzenhain, 63303 Dreieich',
         image: '/gallery/arbeit-6-audi-blau.jpg',
@@ -236,7 +236,7 @@ export const southOffenbachPages = [
         serviceMode: 'Werkstatt & Hol-/Bringservice',
         title: 'Smart Repair & Beulendoktor Langen (Hessen) | Damiko',
         description:
-            'Smart Repair, Beulendoktor & Autolackierung für Langen (Hessen): Kratzer entfernen, Parkdellen ohne Lackieren & Dienstwagen-Leasing-Check inkl. Abholung!',
+            'Smart Repair, Beulendoktor & Lackreparatur für Langen (Hessen): Kratzer entfernen, Parkdellen ohne Lackieren & Dienstwagen-Leasing-Check inkl. Abholung!',
         keywords:
             'Smart Repair Langen, Beulendoktor Langen Hessen, Lackexperte Langen, Neurott, Oberlinden, 63225 Langen',
         image: '/images/smart-repair-2.jpg',
@@ -348,7 +348,7 @@ export const southOffenbachPages = [
         serviceMode: 'Werkstatt & Flughafen-Umfeld Abholung',
         title: 'Beulendoktor, Smart Repair & Lackexperte Kelsterbach | Damiko',
         description:
-            'Beulendoktor, Smart Repair & Autolackierung nahe Kelsterbach & Flughafen Frankfurt: Schnelle Parkhaus-Schrammen, Flotten- & Leasing-Service!',
+            'Beulendoktor, Smart Repair & Lackreparatur nahe Kelsterbach & Flughafen Frankfurt: Schnelle Parkhaus-Schrammen, Flotten- & Leasing-Service!',
         keywords:
             'Beulendoktor Kelsterbach, Smart Repair Kelsterbach, Lackexperte Kelsterbach, Flughafen Frankfurt Smart Repair, Mönchhof, 65451 Kelsterbach',
         image: '/gallery/arbeit-1-vw-id.jpg',
@@ -458,7 +458,7 @@ export const southOffenbachPages = [
         serviceMode: 'Werkstatt & Hol-/Bringservice',
         title: 'Beulendoktor, Lackexperte & Smart Repair Dietzenbach | Damiko',
         description:
-            'Beulendoktor, Smart Repair & Autolackierung für Dietzenbach (63128): Dellen ohne Lackieren (bis 75 % günstiger), Stoßstange lackieren & Hagelschaden-Hilfe!',
+            'Beulendoktor, Smart Repair & Lackreparatur für Dietzenbach (63128): Dellen ohne Lackieren (bis 75 % günstiger), Stoßstange lackieren & Hagelschaden-Hilfe!',
         keywords:
             'Beulendoktor Dietzenbach, Lackexperte Dietzenbach, Smart Repair Dietzenbach, Dellen entfernen Dietzenbach, Steinberg, Hexenberg, 63128 Dietzenbach',
         image: '/gallery/arbeit-3-skoda.jpg',
@@ -476,7 +476,7 @@ export const southOffenbachPages = [
             'Unfall- und Hagelschaden-Abwicklung in Kooperation mit Kfz-Gutachter DK',
             'Direkte Route über B459 & A661 (ca. 24 Min.) oder bequemer Hol- und Bringservice',
         ],
-        localSectionHeading: 'Bezahlbare Dellentechnik & Autolackierung für Familien- und Pendlerautos in Dietzenbach',
+        localSectionHeading: 'Bezahlbare Dellentechnik & Lackreparatur für Familien- und Pendlerautos in Dietzenbach',
         localParagraphs: [
             'Rund um das Rathaus-Center, die dicht bebauten Wohngebiete im Steinberg und Spessartviertel sowie die täglichen Pendlerrouten über B459 und A661 Richtung Offenbach und Frankfurt gehören Parkdellen, Türkantenschläge und abgeschrammte Stoßfänger zu den häufigsten Fahrzeugschäden in Dietzenbach.',
             'Viele Autofahrer schieben solche Reparaturen vor sich her, weil sie hohe Kosten befürchten – dabei droht bei offenen Lackschäden mit der Zeit Rost, und bei Leasing oder Verkauf drücken sichtbare Dellen den Fahrzeugwert empfindlich. Bei Beulendoktor Damiko zeigen wir Ihnen vorab transparent die wirtschaftlichste Lösung: Dellen ohne Lackbruch entfernen wir spurlos per PDR-Technik, lokale Kratzer korrigieren wir per Spot Repair, und tiefere Beschädigungen lackieren wir sauber in unserer Lackierkabine.',
@@ -568,7 +568,7 @@ export const southOffenbachPages = [
         serviceMode: 'Werkstatt & Hol-/Bringservice',
         title: 'Smart Repair & Beulendoktor Mörfelden-Walldorf | Damiko',
         description:
-            'Smart Repair, Beulendoktor & Autolackierung für Mörfelden-Walldorf (64546): Dellen ohne Lackieren, Kratzer entfernen, Teillackierung & Leasing-Check über A5!',
+            'Smart Repair, Beulendoktor & Lackreparatur für Mörfelden-Walldorf (64546): Dellen ohne Lackieren, Kratzer entfernen, Teillackierung & Leasing-Check über A5!',
         keywords:
             'Smart Repair Mörfelden-Walldorf, Beulendoktor Mörfelden-Walldorf, Lackexperte Mörfelden-Walldorf, Lackexperte Walldorf, Mörfelden, 64546 Mörfelden-Walldorf',
         image: '/images/smart-repair-1.jpg',
@@ -678,7 +678,7 @@ export const southOffenbachPages = [
         serviceMode: 'Werkstatt & Hol-/Bringservice',
         title: 'Beulendoktor, Smart Repair & Lackexperte Raunheim | Damiko',
         description:
-            'Beulendoktor, Smart Repair & Autolackierung für Raunheim (65479): Parkdellen ohne Lackieren, Stoßstange lackieren & Firmenwagen-Service nahe Mönchhof!',
+            'Beulendoktor, Smart Repair & Lackreparatur für Raunheim (65479): Parkdellen ohne Lackieren, Stoßstange lackieren & Firmenwagen-Service nahe Mönchhof!',
         keywords:
             'Beulendoktor Raunheim, Lackexperte Raunheim, Smart Repair Raunheim, Dellen entfernen Raunheim, Airportstadt Raunheim, 65479 Raunheim',
         image: '/gallery/arbeit-1-vw-id.jpg',
@@ -792,7 +792,7 @@ export const southOffenbachPages = [
         keywords:
             'Lackexperte Rüsselsheim, Lackexperte Rüsselsheim am Main, Beulendoktor Rüsselsheim, Smart Repair Rüsselsheim, Auto lackieren Rüsselsheim, Königstädten, Bauschheim, 65428 Rüsselsheim',
         image: '/images/lackierung-kabine.jpg',
-        imageAlt: 'Professionelle Autolackierung und Dellentechnik für Fahrzeuge aus Rüsselsheim am Main',
+        imageAlt: 'Professionelle Lackreparatur und Dellentechnik für Fahrzeuge aus Rüsselsheim am Main',
         kicker: 'Autostadt am Main · PLZ 65428 · ca. 25 Min. über A3 / A5',
         heroHeading: 'Lackexperte & Beulendoktor für Rüsselsheim am Main',
         intro: 'In der traditionsreichen Autostadt Rüsselsheim am Main – von der Innenstadt und Haßloch über Königstädten bis Bauschheim – wissen Fahrzeughalter saubere Karosserie- und Lackarbeiten besonders zu schätzen. Beulendoktor Damiko bietet Ihnen präzise Teil- und Unfalllackierungen, lackschadenfreie PDR-Dellentechnik und wirtschaftliches Smart Repair zu fairen Preisen.',

@@ -59,7 +59,7 @@ Das visuelle System basiert auf einem dunklen **Showroom-Luxury-Theme** (Obsidia
 
 ### Haupt- & Leistungsseiten (8)
 - `/` – Startseite (Hero + 3 USPs, Leistungen-Grid, Frankfurt-Lackiererei-Sektion, Über uns, 4-Schritte Leasing-Service, Vorher-/Nachher-Galerie, FAQ, Kontaktformular)
-- `/lackierungen` – Autolackierungen, Teillackierungen & Spot Repair
+- `/lackierungen` – Lackreparaturen, Teillackierungen & Spot Repair
 - `/ausbeulservice` – Mobiler Kfz-Ausbeulservice (PDR Dellentechnik)
 - `/smart-repair` – Smart Repair & Kleinschadenreparatur
 - `/leasingruecklaeufer` – 4-Schritte Leasingrückläufer-Service inkl. Checkliste

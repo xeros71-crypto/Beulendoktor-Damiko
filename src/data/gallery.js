@@ -48,7 +48,7 @@ export const workshopHighlights = [
         id: 'kabine',
         src: '/images/lackierung-kabine.jpg',
         title: 'Moderne Lackierkabine',
-        category: 'Autolackierung',
+        category: 'Lackreparatur',
         alt: 'Fahrzeug in der Lackierkabine für eine staubfreie Lackierung',
     },
     {

@@ -70,7 +70,7 @@ const Footer = () => {
                 <div className={styles.column}>
                     <p className={styles.title}>Über Damiko</p>
                     <p className={styles.text}>
-                        Seit {BUSINESS_INFO.foundedYear} Ihr Spezialist für Autolackierungen, Smart Repair,
+                        Seit {BUSINESS_INFO.foundedYear} Ihr Spezialist für Lackreparaturen, Smart Repair,
                         lackschadenfreie Dellentechnik, Hagelschäden und Leasingrückläufer in Frankfurt am Main und im gesamten Rhein-Main-Gebiet.
                     </p>
                     <p className={styles.partnerBadge}>{BUSINESS_INFO.partnerNote}</p>
@@ -79,7 +79,7 @@ const Footer = () => {
                 <div className={styles.column}>
                     <p className={styles.title}>Leistungen</p>
                     <ul className={styles.links}>
-                        <li><Link to="/lackierungen">Autolackierungen</Link></li>
+                        <li><Link to="/lackierungen">Lackreparaturen</Link></li>
                         <li><Link to="/ausbeulservice">Mobiler Ausbeulservice</Link></li>
                         <li><Link to="/smart-repair">Smart Repair</Link></li>
                         <li><Link to="/leasingruecklaeufer">Leasingrückläufer-Service</Link></li>

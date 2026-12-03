@@ -98,7 +98,7 @@ const FrankfurtPaintSection = () => {
 
                     <div className={styles.localActions}>
                         <Link to="/lackierungen" className={styles.primaryCta}>
-                            <span>Autolackierung &amp; Preise im Detail</span>
+                            <span>Lackreparatur &amp; Preise im Detail</span>
                             <span aria-hidden="true">&rarr;</span>
                         </Link>
                         <Link to="/lackexperte-frankfurt" className={styles.secondaryCta}>

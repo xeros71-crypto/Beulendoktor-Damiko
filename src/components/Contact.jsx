@@ -317,7 +317,7 @@ const Contact = () => {
                                 value={formData.service}
                                 onChange={handleChange}
                             >
-                                <option value="lackierungen">Autolackierung / Teillackierung</option>
+                                <option value="lackierungen">Lackreparatur / Teillackierung</option>
                                 <option value="ausbeulservice">Mobiler Ausbeulservice (Dellentechnik)</option>
                                 <option value="smart-repair">Smart Repair / Spot Repair</option>
                                 <option value="leasingruecklaeufer">Leasingrückläufer-Service</option>

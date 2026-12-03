@@ -9,7 +9,7 @@ const ServicesOverview = () => {
             <div className={styles.inner}>
                 <div className="reveal">
                     <span className={styles.kicker}>Lackexperte &amp; Dellentechnik in Frankfurt</span>
-                    <h2 className={styles.heading}>Autolackierung, Smart Repair &amp; Beulendoktor aus einer Hand</h2>
+                    <h2 className={styles.heading}>Lackreparatur, Smart Repair &amp; Beulendoktor aus einer Hand</h2>
                     <p className={styles.subtitle}>
                         Von der exakten Teillackierung (Stoßstange, Kotflügel, Tür) in unserer Lackierkabine über
                         Smart Repair und lackschadenfreies Ausbeulen bis zum kompletten Leasingrückläufer-Service in Frankfurt am Main.

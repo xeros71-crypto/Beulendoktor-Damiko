@@ -44,7 +44,7 @@ const ALLOWED_SERVICES = new Set([
 
 const SERVICE_LABELS = {
     allgemein: 'Allgemeine Anfrage',
-    lackierungen: 'Autolackierung / Teillackierung',
+    lackierungen: 'Lackreparatur / Teillackierung',
     ausbeulservice: 'Mobiler Ausbeulservice (Dellentechnik)',
     'smart-repair': 'Smart Repair / Spot Repair',
     leasingruecklaeufer: 'Leasingrückläufer-Service',

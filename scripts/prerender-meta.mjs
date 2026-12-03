@@ -53,11 +53,11 @@ function buildAllRoutes() {
             changefreq: 'monthly',
             title: 'Galerie & Referenzen – Lackexperte Frankfurt | Damiko',
             description:
-                'Vorher-Nachher-Referenzen von Beulendoktor Damiko in Frankfurt: Autolackierung, Teillackierung, Smart Repair & lackschadenfreie Dellenentfernung.',
+                'Vorher-Nachher-Referenzen von Beulendoktor Damiko in Frankfurt: Lackreparatur, Teillackierung, Smart Repair & lackschadenfreie Dellenentfernung.',
             keywords:
-                'Galerie Lackexperte Frankfurt, Vorher Nachher Autolackierung Frankfurt, Beulendoktor Damiko Referenzen, Smart Repair Ergebnisse Frankfurt',
+                'Galerie Lackexperte Frankfurt, Vorher Nachher Lackreparatur Frankfurt, Beulendoktor Damiko Referenzen, Smart Repair Ergebnisse Frankfurt',
             image: '/gallery/arbeit-2-porsche-911.jpg',
-            imageAlt: 'Vorher-Nachher-Referenzen für Autolackierung und Dellentechnik in Frankfurt',
+            imageAlt: 'Vorher-Nachher-Referenzen für Lackreparatur und Dellentechnik in Frankfurt',
             schema: buildGalleryPageSchema([...galleryItems, ...workshopHighlights]),
         },
         {
