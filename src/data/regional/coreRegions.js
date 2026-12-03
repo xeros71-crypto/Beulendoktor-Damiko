@@ -38,7 +38,7 @@ export const coreRegionalPages = [
         localParagraphs: [
             'Gerade im dichten Frankfurter Stadtverkehr, in engen Parkhäusern in der Innenstadt, im Westend, Nordend, Bornheim oder rund um Eschersheim und Preungesheim entstehen schnell lästige Parkdellen, Türkantenschläge und Stoßstangen-Kratzer. Wer einen zuverlässigen Lackexperten in Frankfurt sucht, möchte ein unsichtbares Farbergebnis ohne Farbunterschied, ehrliche Preise ohne unnötigen Bauteil-Austausch und eine schnelle Abwicklung.',
             'Genau darauf ist Beulendoktor Damiko seit 2014 spezialisiert: Wir prüfen jeden Schaden persönlich und wählen das wirtschaftlichste Verfahren – von Spot Repair ab ca. 150–250 € über präzise Teillackierungen (oft ca. 400–600 €) bis zum lackschadenfreien Ausbeulen.',
-            'Über unsere direkte Anbindung an die A661 und B3 sind wir aus allen Frankfurter Stadtteilen in wenigen Minuten erreichbar – auf Wunsch holen wir Ihr Fahrzeug im gesamten Stadtgebiet ab und bringen es fertig lackiert und instandgesetzt zurück.',
+            'Über unsere direkte Anbindung an die A661 und B3 sind wir aus allen Frankfurter Stadtteilen in wenigen Minuten erreichbar – auf Wunsch holen wir Ihr Fahrzeug im gesamten Stadtgebiet ab und bringen es fertig lackiert und instand gesetzt zurück.',
         ],
         localCasesHeading: 'Typische Schadenfälle in Frankfurt am Main',
         localCases: [

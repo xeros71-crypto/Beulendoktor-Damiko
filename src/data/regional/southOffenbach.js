@@ -37,7 +37,7 @@ export const southOffenbachPages = [
         localSectionHeading: 'Flotten-, Parkhaus- & Lackservice für Neu-Isenburg, Gravenbruch und Zeppelinheim',
         localParagraphs: [
             'In Neu-Isenburg treffen dichter Einkaufs- und Pendlerverkehr rund um das Isenburg-Zentrum und die Frankfurter Straße auf einen der bedeutendsten Dienstleistungs- und Firmenstandorte im Süden Frankfurts. Enge Parkdecks, hoher Termindruck und häufige Kurzstrecken sorgen regelmäßig für angeschrammte Stoßfänger, zerkratzte Felgen- oder Radlaufbereiche und unangenehme Türkantendellen.',
-            'Wer vor einer Leasingrückgabe steht oder sein privates Fahrzeug werterhaltend instandsetzen möchte, profitiert bei Beulendoktor Damiko von kurzen Wegen und klaren Preisen: Kleinere Lackschäden lösen wir per Spot Repair ab ca. 150–250 €, Dellen ohne Lackbruch drücken wir spurlos per PDR heraus, und größere Schäden lackieren wir staubfrei in unserer Lackierkabine ohne Farbunterschied.',
+            'Wer vor einer Leasingrückgabe steht oder sein privates Fahrzeug werterhaltend instand setzen möchte, profitiert bei Beulendoktor Damiko von kurzen Wegen und klaren Preisen: Kleinere Lackschäden lösen wir per Spot Repair ab ca. 150–250 €, Dellen ohne Lackbruch drücken wir spurlos per PDR heraus, und größere Schäden lackieren wir staubfrei in unserer Lackierkabine ohne Farbunterschied.',
             'Auf Wunsch übernehmen wir den kompletten Ablauf inklusive Abholung direkt am Arbeitsplatz im Gewerbegebiet Neu-Isenburg oder vor Ihrer Haustür in Gravenbruch und Zeppelinheim – sauber geplant und ohne unnötige Standtage.',
         ],
         localCasesHeading: 'Typische Einsätze für Fahrzeuge aus Neu-Isenburg',
@@ -234,7 +234,7 @@ export const southOffenbachPages = [
         driveTime: 'ca. 24 Min.',
         routeSummary: 'über A661 oder A5',
         serviceMode: 'Werkstatt & Hol-/Bringservice',
-        title: 'Smart Repair, Beulendoktor & Lackexperte Langen (Hessen) | Damiko',
+        title: 'Smart Repair & Beulendoktor Langen (Hessen) | Damiko',
         description:
             'Smart Repair, Beulendoktor & Autolackierung für Langen (Hessen): Kratzer entfernen, Parkdellen ohne Lackieren & Dienstwagen-Leasing-Check inkl. Abholung!',
         keywords:
@@ -458,11 +458,11 @@ export const southOffenbachPages = [
         serviceMode: 'Werkstatt & Hol-/Bringservice',
         title: 'Beulendoktor, Lackexperte & Smart Repair Dietzenbach | Damiko',
         description:
-            'Beulendoktor, Smart Repair & Autolackierung für Dietzenbach (63128): Dellen ohne Lackieren (bis 75 % günstiger), Stoßstange lackieren & Hagelschaden-Service!',
+            'Beulendoktor, Smart Repair & Autolackierung für Dietzenbach (63128): Dellen ohne Lackieren (bis 75 % günstiger), Stoßstange lackieren & Hagelschaden-Hilfe!',
         keywords:
             'Beulendoktor Dietzenbach, Lackexperte Dietzenbach, Smart Repair Dietzenbach, Dellen entfernen Dietzenbach, Steinberg, Hexenberg, 63128 Dietzenbach',
         image: '/gallery/arbeit-3-skoda.jpg',
-        imageAlt: 'Fachgerecht instandgesetztes Familienfahrzeug nach Dellen- und Lackreparatur für Dietzenbach',
+        imageAlt: 'Fachgerecht instand gesetztes Familienfahrzeug nach Dellen- und Lackreparatur für Dietzenbach',
         kicker: 'Kreisstadt Offenbach · PLZ 63128 · ca. 24 Min. über A661',
         heroHeading: 'Beulendoktor & Lackexperte für Dietzenbach',
         intro: 'Für Autofahrer aus der Kreisstadt Dietzenbach – ob Altstadt, Steinberg, Hexenberg oder Wingertsberg – bietet Beulendoktor Damiko ehrliche Handwerksqualität ohne überhöhte Werkstattkosten. Von der lackschadenfreien Dellenentfernung über punktgenaues Smart Repair bis zur kompletten Teillackierung erhalten Sie alles transparent aus einer Hand.',
@@ -566,7 +566,7 @@ export const southOffenbachPages = [
         driveTime: 'ca. 22 Min.',
         routeSummary: 'direkt über die A5',
         serviceMode: 'Werkstatt & Hol-/Bringservice',
-        title: 'Smart Repair, Beulendoktor & Lackexperte Mörfelden-Walldorf | Damiko',
+        title: 'Smart Repair & Beulendoktor Mörfelden-Walldorf | Damiko',
         description:
             'Smart Repair, Beulendoktor & Autolackierung für Mörfelden-Walldorf (64546): Dellen ohne Lackieren, Kratzer entfernen, Teillackierung & Leasing-Check über A5!',
         keywords:

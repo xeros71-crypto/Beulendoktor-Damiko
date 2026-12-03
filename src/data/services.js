@@ -225,7 +225,7 @@ export const services = [
             },
         ],
         seoParagraphs: [
-            'Smart Repair („Small to Medium Area Repair Techniques“) kombiniert moderne Werkzeuge, Spezialmaterialien und jahrelange Erfahrung als Lackexperte. Statt große Flächen abzuschleifen oder Teile zu ersetzen, wird exakt der betroffene Bereich instandgesetzt.',
+            'Smart Repair („Small to Medium Area Repair Techniques“) kombiniert moderne Werkzeuge, Spezialmaterialien und jahrelange Erfahrung als Lackexperte. Statt große Flächen abzuschleifen oder Teile zu ersetzen, wird exakt der betroffene Bereich instand gesetzt.',
             'Ob Privatfahrzeug, Firmenwagen oder Leasingfahrzeug in Frankfurt und Rhein-Main: Wir beraten Sie ehrlich, ob Smart Repair bei Ihrem Schaden das perfekte Ergebnis liefert oder eine Teillackierung sinnvoller ist.',
         ],
         faqs: [

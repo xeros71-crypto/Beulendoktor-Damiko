@@ -51,7 +51,7 @@ function buildAllRoutes() {
             slug: 'galerie',
             priority: '0.8',
             changefreq: 'monthly',
-            title: 'Referenzen & Galerie – Lackexperte Frankfurt',
+            title: 'Galerie & Referenzen – Lackexperte Frankfurt | Damiko',
             description:
                 'Vorher-Nachher-Referenzen von Beulendoktor Damiko in Frankfurt: Autolackierung, Teillackierung, Smart Repair & lackschadenfreie Dellenentfernung.',
             keywords:

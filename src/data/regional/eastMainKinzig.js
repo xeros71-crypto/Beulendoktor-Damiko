@@ -243,7 +243,7 @@ export const eastMainKinzigPages = [
         keywords:
             'Beulendoktor Mühlheim am Main, Lackexperte Mühlheim, Smart Repair Mühlheim am Main, Dellen entfernen Mühlheim, Dietesheim, Lämmerspiel, 63165 Mühlheim',
         image: '/gallery/arbeit-3-skoda.jpg',
-        imageAlt: 'Instandgesetztes Fahrzeug nach Dellentechnik und Smart Repair für Mühlheim am Main',
+        imageAlt: 'Instand gesetztes Fahrzeug nach Dellentechnik und Smart Repair für Mühlheim am Main',
         kicker: 'Kreis Offenbach · PLZ 63165 · ca. 18 Min. über A661',
         heroHeading: 'Beulendoktor & Smart Repair für Mühlheim am Main',
         intro: 'Südlich des Mains zwischen Offenbach und Hanau – in Mühlheim, Dietesheim und Lämmerspiel – sind wir Ihr persönlicher Ansprechpartner, wenn Parkdellen, Türkantenschläge oder ärgerliche Lackschrammen schnell, sauber und bezahlbar verschwinden sollen.',
@@ -371,7 +371,7 @@ export const eastMainKinzigPages = [
         localParagraphs: [
             'Viele Einwohner aus Niederdorfelden pendeln täglich über die B521 Richtung Bad Vilbel und Frankfurt oder stellen ihr Fahrzeug am Bahnhof der Niddertalbahn und an den Einkaufsmärkten an der Berger Straße ab. Eine angeschlagene Fahrzeugtür auf dem Parkplatz, ein Rempler an der Stoßstange oder Steinschläge auf der Landstraße sind dort schnell passiert.',
             'Statt für solche Alltagsschäden weite Wege oder teure Vertragswerkstatt-Rechnungen in Kauf zu nehmen, finden Fahrzeughalter aus Niederdorfelden bei Beulendoktor Damiko einen persönlichen Handwerksbetrieb direkt um die Ecke: Wir drücken Dellen bei intaktem Lack komplett ohne Spachteln heraus und lackieren tiefere Schrammen punktgenau per Spot Repair oder als saubere Kabinen-Teillackierung.',
-            'Senden Sie uns vorab einfach zwei bis drei Fotos per WhatsApp – wir nennen Ihnen sofort einen verlässlichen Preisrahmen und stimmen ab, ob wir mobil zu Ihnen nach Niederdorfelden kommen oder Ihr Fahrzeug am Standort instandsetzen.',
+            'Senden Sie uns vorab einfach zwei bis drei Fotos per WhatsApp – wir nennen Ihnen sofort einen verlässlichen Preisrahmen und stimmen ab, ob wir mobil zu Ihnen nach Niederdorfelden kommen oder Ihr Fahrzeug am Standort instand setzen.',
         ],
         localCasesHeading: 'Typische Reparaturen für Fahrzeuge aus Niederdorfelden',
         localCases: [
@@ -461,7 +461,7 @@ export const eastMainKinzigPages = [
         keywords:
             'Beulendoktor Schöneck, Lackexperte Schöneck, Smart Repair Schöneck, Kilianstädten, Büdesheim, Oberdorfelden, Hagelschaden Schöneck, 61137 Schöneck',
         image: '/images/aufbereitung-2.jpg',
-        imageAlt: 'Instandgesetztes und poliertes Fahrzeug für Kunden aus Schöneck in Hessen',
+        imageAlt: 'Instand gesetztes und poliertes Fahrzeug für Kunden aus Schöneck in Hessen',
         kicker: 'Main-Kinzig · PLZ 61137 · ca. 14 Min. über B521',
         heroHeading: 'Beulendoktor & Lackexperte für Schöneck (Hessen)',
         intro: 'Für Fahrzeugbesitzer aus den drei Schönecker Ortsteilen Kilianstädten, Büdesheim und Oberdorfelden liegt Beulendoktor Damiko nur rund 14 Fahrminuten entlang der B521 entfernt. Wir beseitigen Park- und Hageldellen ohne Lackieren, reparieren Kratzer per Smart Repair und lackieren Karosserieteile in exakter Werksfarbe.',
@@ -639,7 +639,7 @@ export const eastMainKinzigPages = [
             },
             {
                 q: 'Bieten Sie für Windecken, Heldenbergen oder Ostheim auch Abholung an?',
-                a: 'Ja, nach vorheriger Terminabsprache holen wir Ihr Fahrzeug gerne in allen fünf Nidderauer Stadtteilen ab und liefern es fertig instandgesetzt zurück.',
+                a: 'Ja, nach vorheriger Terminabsprache holen wir Ihr Fahrzeug gerne in allen fünf Nidderauer Stadtteilen ab und liefern es fertig instand gesetzt zurück.',
             },
             {
                 q: 'Wie bekomme ich vorab ein Angebot?',

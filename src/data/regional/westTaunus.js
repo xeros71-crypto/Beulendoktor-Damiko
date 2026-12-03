@@ -453,7 +453,7 @@ export const westTaunusPages = [
         driveTime: 'ca. 22 Min.',
         routeSummary: 'über B8 & A66',
         serviceMode: 'Werkstatt & Hol-/Bringservice',
-        title: 'Beulendoktor, Smart Repair & Lackexperte Kelkheim (Taunus) | Damiko',
+        title: 'Beulendoktor & Lackexperte Kelkheim (Taunus) | Damiko',
         description:
             'Ihr Beulendoktor, Smart Repair & Lackexperte für Kelkheim (Taunus): Dellen ohne Lackieren, Ladekanten- & Stoßstangen-Reparatur & Hol-/Bringservice!',
         keywords:
@@ -896,9 +896,9 @@ export const westTaunusPages = [
         driveTime: 'ca. 10–22 Min.',
         routeSummary: 'über A66, A5 & B8',
         serviceMode: 'Werkstatt, Mobil & Hol-/Bringservice',
-        title: 'Beulendoktor, Lackexperte & Smart Repair Main-Taunus-Kreis | Damiko',
+        title: 'Beulendoktor & Lackexperte Main-Taunus-Kreis | Damiko',
         description:
-            'Ihr Beulendoktor, Smart Repair & Lackexperte für den gesamten Main-Taunus-Kreis (MTK): Dellen ohne Lackieren, Teillackierung & Leasing-Service inkl. Abholung!',
+            'Ihr Beulendoktor & Lackexperte für den gesamten Main-Taunus-Kreis (MTK): Dellen ohne Lackieren, Teillackierung & Leasing-Service inkl. Abholung!',
         keywords:
             'Beulendoktor Main-Taunus-Kreis, Lackexperte Main-Taunus-Kreis, Smart Repair MTK, Lackexperte Main-Taunus, Leasingrückläufer MTK, Hagelschaden Main-Taunus-Kreis',
         image: '/gallery/arbeit-5-porsche-cayenne.jpg',
@@ -979,7 +979,7 @@ export const westTaunusPages = [
             },
             {
                 q: 'Bieten Sie im Main-Taunus-Kreis auch einen Hol- und Bringservice an?',
-                a: 'Ja! Nach vorheriger Terminabsprache holen wir Ihr Fahrzeug direkt bei Ihnen Zuhause oder an Ihrem Arbeitsplatz im Main-Taunus-Kreis ab und liefern es fertig instandgesetzt zurück.',
+                a: 'Ja! Nach vorheriger Terminabsprache holen wir Ihr Fahrzeug direkt bei Ihnen Zuhause oder an Ihrem Arbeitsplatz im Main-Taunus-Kreis ab und liefern es fertig instand gesetzt zurück.',
             },
             {
                 q: 'Wie funktioniert der Vorab-Kostenvoranschlag per WhatsApp?',
