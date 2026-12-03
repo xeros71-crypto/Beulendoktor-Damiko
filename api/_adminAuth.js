@@ -1,11 +1,7 @@
 import crypto from 'node:crypto';
 
-const AUTH_WINDOW_MS = 15 * 60 * 1000;
-const AUTH_MAX_FAILURES = 10;
-const MAX_AUTH_ENTRIES = 2000;
 const SESSION_TTL_SECONDS = 8 * 60 * 60; // 8 Stunden
 const MAX_BODY_BYTES = 1024 * 1024; // 1 MB (fuer komprimierte Bild-Uploads)
-const authFailures = new Map();
 
 function isSecureRequest(req) {
     const proto = req.headers['x-forwarded-proto'];
@@ -67,33 +63,6 @@ export function isAllowedOrigin(req) {
 
 export function hasFetchCsrfHeader(req) {
     return String(req.headers['x-requested-with'] || '').toLowerCase() === 'fetch';
-}
-
-export function isAuthBlocked(ip) {
-    const now = Date.now();
-    for (const [k, entry] of authFailures.entries()) {
-        if (now - entry.start > AUTH_WINDOW_MS) authFailures.delete(k);
-    }
-    const entry = authFailures.get(ip);
-    return Boolean(entry && entry.count >= AUTH_MAX_FAILURES);
-}
-
-export function recordAuthFailure(ip) {
-    const now = Date.now();
-    if (authFailures.size >= MAX_AUTH_ENTRIES && !authFailures.has(ip)) {
-        const oldestKey = authFailures.keys().next().value;
-        if (oldestKey !== undefined) authFailures.delete(oldestKey);
-    }
-    const entry = authFailures.get(ip);
-    if (!entry) {
-        authFailures.set(ip, { count: 1, start: now });
-    } else {
-        entry.count += 1;
-    }
-}
-
-export function clearAuthFailures(ip) {
-    authFailures.delete(ip);
 }
 
 export function verifyPassword(provided) {

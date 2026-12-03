@@ -2,9 +2,6 @@ import {
     getClientIp,
     isAllowedOrigin,
     hasFetchCsrfHeader,
-    isAuthBlocked,
-    recordAuthFailure,
-    clearAuthFailures,
     verifyPassword,
     createSessionToken,
     verifyAdminSession,
@@ -12,6 +9,7 @@ import {
     clearSessionCookie,
     parseJsonBody,
 } from './_adminAuth.js';
+import { consumeAuthAttempt, clearAuthAttempts } from './_authLimit.js';
 
 export default async function handler(req, res) {
     res.setHeader('Cache-Control', 'no-store, max-age=0');
@@ -51,14 +49,6 @@ export default async function handler(req, res) {
                 return res.status(415).json({ error: 'Unsupported Media Type' });
             }
 
-            const ip = getClientIp(req);
-            if (isAuthBlocked(ip)) {
-                res.setHeader('Retry-After', '900');
-                return res.status(429).json({
-                    error: 'Zu viele fehlgeschlagene Anmeldeversuche. Bitte in 15 Minuten erneut versuchen.',
-                });
-            }
-
             const { body, error: parseError, status: parseStatus } = parseJsonBody(req);
             if (parseError) {
                 return res.status(parseStatus || 400).json({ error: parseError });
@@ -68,12 +58,19 @@ export default async function handler(req, res) {
                 ? body.password
                 : '';
 
+            const ip = getClientIp(req);
+            if (!(await consumeAuthAttempt(ip))) {
+                res.setHeader('Retry-After', '900');
+                return res.status(429).json({
+                    error: 'Zu viele fehlgeschlagene Anmeldeversuche. Bitte in 15 Minuten erneut versuchen.',
+                });
+            }
+
             if (!verifyPassword(providedPassword)) {
-                recordAuthFailure(ip);
                 return res.status(401).json({ error: 'Ungültiges Admin-Passwort.' });
             }
 
-            clearAuthFailures(ip);
+            await clearAuthAttempts(ip);
             const token = createSessionToken();
             setSessionCookie(req, res, token);
             return res.status(200).json({ authenticated: true });
