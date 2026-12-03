@@ -456,7 +456,7 @@ export const southOffenbachPages = [
         driveTime: 'ca. 24 Min.',
         routeSummary: 'über B459 & A661',
         serviceMode: 'Werkstatt & Hol-/Bringservice',
-        title: 'Beulendoktor, Lackexperte & Smart Repair Dietzenbach | Damiko',
+        title: 'Beulendoktor, Lackexperte, Smart Repair Dietzenbach | Damiko',
         description:
             'Beulendoktor, Smart Repair & Lackreparatur für Dietzenbach (63128): Dellen ohne Lackieren (bis 75 % günstiger), Stoßstange lackieren & Hagelschaden-Hilfe!',
         keywords:
@@ -786,7 +786,7 @@ export const southOffenbachPages = [
         driveTime: 'ca. 25 Min.',
         routeSummary: 'über A3 / A5 oder A60 / A66',
         serviceMode: 'Werkstatt & Hol-/Bringservice',
-        title: 'Lackexperte, Beulendoktor & Smart Repair Rüsselsheim | Damiko',
+        title: 'Lackexperte, Beulendoktor, Smart Repair Rüsselsheim | Damiko',
         description:
             'Ihr Lackexperte, Beulendoktor & Smart Repair Profi für Rüsselsheim am Main (65428): Teillackierung, Dellen ohne Lackieren & Leasing-Service!',
         keywords:

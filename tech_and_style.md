@@ -16,7 +16,7 @@ Dieses Dokument beschreibt die technische Architektur, das Performance-/SEO-Setu
 | **Structured Data & KI-SEO** | Schema.org JSON-LD `@graph` + `public/llms.txt` | `AutoBodyShop`, `AutoRepair`, `Service`, `OfferCatalog`, `BreadcrumbList`, `FAQPage` & `ImageGallery` in `src/data/businessSchema.js` |
 | **Backend (Serverless)** | Vercel Functions (`api/contact.js`, `api/gallery.js`, `api/admin-session.js`) | HMAC-signierte Anti-Bot-Formular-Tokens (On-Focus-Abruf), Replay-Schutz, verteiltes Rate-Limiting, geschütztes Galerie-Admin-CMS (`/admin`) |
 | **Datenbank & E-Mail** | Firebase Firestore (`firebase-admin`) + Resend (`resend`) | Persistente Speicherung von Anfragen (`inquiries`), dynamischen Galerie-Einträgen (`gallery`) sowie HTML-/Plain-Text-E-Mail-Versand |
-| **Security & DSGVO** | Strikte HTTP-Header (`vercel.json`) + `CookieConsent.jsx` | CSP (`default-src 'self'`), HSTS (Preload), `X-Frame-Options: DENY`, `Permissions-Policy` & TDDDG/DSGVO-konformes Consent-Management |
+| **Security & DSGVO** | Strikte HTTP-Header (`vercel.json`) | CSP (`default-src 'self'`), HSTS (Preload), `X-Frame-Options: DENY`, `Permissions-Policy` & keine Analyse-/Werbedienste, daher kein Consent-Banner |
 | **Code-Qualität** | ESLint 10 (Flat Config) | Einheitliche statische Prüfung für `src/`, `api/` und `scripts/` |
 
 ---

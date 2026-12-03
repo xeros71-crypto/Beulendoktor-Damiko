@@ -65,6 +65,14 @@ const Datenschutz = () => {
                     </li>
                 </ul>
                 <p>
+                    <strong>Schutz vor Spam und Missbrauch:</strong> Um automatisierte und massenhafte Anfragen abzuwehren,
+                    verarbeiten wir beim Absenden des Formulars Ihre IP-Adresse, Ihre E-Mail-Adresse und den Nachrichtentext
+                    zu pseudonymen Prüfwerten (Hashwerten) und speichern diese in Google Cloud Firestore. Die IP-Adresse wird
+                    dabei nicht im Klartext gespeichert. Ausgewertet werden die Prüfwerte nur für Zeiträume von höchstens
+                    24 Stunden. Rechtsgrundlage ist unser berechtigtes Interesse an einem sicheren und funktionsfähigen
+                    Kontaktformular (Art. 6 Abs. 1 lit. f DSGVO).
+                </p>
+                <p>
                     Ihre Daten werden gelöscht, sobald sie für die Bearbeitung Ihrer Anfrage nicht mehr erforderlich sind und keine
                     gesetzlichen Aufbewahrungspflichten entgegenstehen.
                 </p>
@@ -78,14 +86,11 @@ const Datenschutz = () => {
                     zu dem jeweiligen Anbieter her.
                 </p>
 
-                <h2>6. Cookies &amp; Local Storage (Einwilligungsverwaltung)</h2>
+                <h2>6. Cookies &amp; Local Storage</h2>
                 <p>
-                    Wir nutzen technisch notwendigen Local Storage (<code>damiko_cookie_consent_v1</code>), um Ihre Auswahl im
-                    Cookie-Banner lokal in Ihrem Browser zu speichern (§ 25 Abs. 2 Nr. 2 TDDDG). Optionale Kategorien
-                    (Statistik &amp; Reichweite sowie externe Inhalte) werden ausschließlich nach Ihrer ausdrücklichen
-                    Einwilligung aktiviert (Art. 6 Abs. 1 lit. a DSGVO, § 25 Abs. 1 TDDDG). Sie können Ihre Entscheidung
-                    jederzeit über das Cookie-Symbol unten links oder den Link „Cookie-Einstellungen“ im Footer ändern oder
-                    widerrufen.
+                    Wir setzen auf dieser Website keine Analyse-, Statistik- oder Werbedienste ein und binden keine externen
+                    Inhalte ein. Für den Besuch speichern wir keine Cookies und keine Einträge im Local Storage Ihres Browsers,
+                    die diesen Zwecken dienen. Eine Einwilligung über ein Cookie-Banner ist deshalb nicht erforderlich.
                 </p>
 
                 <h2>7. Ihre Rechte als betroffene Person</h2>

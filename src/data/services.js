@@ -190,7 +190,7 @@ export const services = [
         kicker: 'Schnell · Wirtschaftlich · Frankfurt',
         heroTitle: 'Smart Repair & Spot Repair in Frankfurt für Kratzer, Steinschläge & Dellen',
         shortDesc: 'Gezielte Kleinschaden-Lackierung & Reparatur statt teurem Teiletausch – schnell, umweltfreundlich und werterhaltend.',
-        seoTitle: 'Smart Repair & Spot Repair Frankfurt | Damiko',
+        seoTitle: 'Smart Repair & Lackschäden Frankfurt | Damiko',
         seoDescription: 'Smart Repair & Spot Repair in Frankfurt: Kratzer, Steinschläge, Stoßstangen-Schrammen und kleine Dellen schnell, fair & umweltschonend entfernen.',
         seoKeywords: 'Smart Repair Frankfurt, Spot Repair Frankfurt, Kratzer entfernen Auto Frankfurt, Steinschlag reparieren Frankfurt, Lackschaden günstig reparieren Frankfurt',
         heroImage: '/images/smart-repair-1.jpg',

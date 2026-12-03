@@ -676,7 +676,7 @@ export const westTaunusPages = [
         driveTime: 'ca. 22 Min.',
         routeSummary: 'direkt über A66 & A5',
         serviceMode: 'Werkstatt & Hol-/Bringservice',
-        title: 'Smart Repair, Beulendoktor & Lackexperte Hattersheim | Damiko',
+        title: 'Smart Repair, Beulendoktor, Lackexperte Hattersheim | Damiko',
         description:
             'Smart Repair, Beulendoktor & Lackreparatur für Hattersheim am Main (65795): Kratzer entfernen, Teillackierung & Dellen ohne Lackieren. 22 Min. über A66!',
         keywords:
